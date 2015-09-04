@@ -10,9 +10,12 @@
 
 
 1.	Usuário possui o perfil “Aluno” ;
+
 2.	Operação disponível nos seguintes casos:
-a.	O usuário está logado;
-b.	O usuário ainda não possui histórico registrado;
+
+> 2.1.	O usuário está logado;
+
+> 2.2.	O usuário ainda não possui histórico registrado;
 
 
 ### 3. Fluxo de Execução
@@ -20,15 +23,29 @@ b.	O usuário ainda não possui histórico registrado;
 
 
 ### 3.1 Fluxo Básico
-O sistema apresenta duas opções para inserir o histórico [P1_1]:
-a. Inserir manualmente;
-b. Extrair do MW;
-O usuário informa quantos semestres possui completos;
-O sistema apresenta os campos para que o usuário insira seu histórico [P1_2];
-O usuário insere o histórico de todas as matérias que já realizou;
-O usuário opta por prosseguir;
-O sistema apresenta a opção de registrar monitorias e projetos que o aluno já realizou.
-O usuário preenche o formulário (optativo).
+1. O sistema apresenta duas opções para inserir o histórico [P1_1]:
+
+> 1.1 Inserir manualmente;
+
+> 1.2. Extrair do MW;
+
+2. O usuário informa quantos semestres possui completos;
+
+3. O sistema apresenta os campos para que o usuário insira seu histórico [P1_2];
+
+4. O usuário insere o histórico de todas as matérias que já realizou;
+
+5. O usuário opta por prosseguir;
+
+6. O sistema apresenta a opção de registrar monitorias e projetos que o aluno já realizou;
+
+7. O usuário preenche o formulário (optativo);
+
+8. O usuário salva o histórico.
+
+> 8.1 O usuário cancela a operação.
+> 8.2 O usuário volta para o cadastro do histórico. Passo 1.
+
 
 ### 3.2 Fluxos Alternativos
 
