@@ -23,6 +23,7 @@
 
 
 ### 3.1 Fluxo Básico
+
 1. O sistema apresenta duas opções para inserir o histórico [P1_1]:
 
 > 1.1 Inserir manualmente;
@@ -44,6 +45,7 @@
 8. O usuário salva o histórico.
 
 > 8.1 O usuário cancela a operação.
+
 > 8.2 O usuário volta para o cadastro do histórico. Passo 1.
 
 
