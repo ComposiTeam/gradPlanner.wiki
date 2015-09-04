@@ -8,6 +8,9 @@
 [A](Glossary#a) - [B](Glossary#b) - [C](Glossary#c) - [D](Glossary#d) - [F](Glossary#f) - [G](Glossary#g) - [H](Glossary#h) - [I](Glossary#i) - [J](Glossary#j) - [K](Glossary#k) - [L](Glossary#l) - [M](Glossary#m) - [N](Glossary#n) - [O](Glossary#o) - [P](Glossary#p) - [Q](Glossary#q) - [R](Glossary#r) - [S](Glossary#s) - [T](Glossary#t) - [U](Glossary#u) - [V](Glossary#v) - [X](Glossary#x) - [Y](Glossary#y) - [Z](Glossary#z)
 
 
+### [Referências]
+
+UNIVERSIDADE DE BRASÍLIA. Guia do Calouro. Disponível em: <http://www.unb.br/administracao/decanatos/deg/downloads/index/guia_calouro_1_2015.pdf>. Acesso em: 04 de setembro de 2015.
 
 ***
 
@@ -20,6 +23,9 @@
 
 #### A
 
+| Termo| Descrição |  |
+|:-----------:|:--------------------------------------------------------------------------------------------------:|:-------------:|
+| Aluno |  Estudante de graduação da Faculdade UnB Gama de quaisquer Engenharias |
 
 ***
 
@@ -27,16 +33,25 @@
 #### B
 
 
+
 ***
 
 ####C
 
+| Termo| Descrição |  Categorias|
+|:-----------:|:--------------------------------------------------------------------------------------------------:|:-------------:|
+|Currículo do curso| O currículo de um curso da UnB é composto de um conjunto de exigências para integralizar conteúdos curriculares e uma carga horária total do curso.|  As disciplinas do currículo pleno de cada curso são categorizadas como **obrigatórias**, **obrigatórias seletivas** e **optativas**, como parte do **módulo integrante**. Além dessas, cada curso tem uma carga curricular em **módulo livre**, opcional, que pode ser composta individualmente pelo estudante, entre todas as disciplinas não pertencentes ao currículo do curso.|
 
 ***
 
 
 ####D
 
+| Termo| Descrição |  |
+|:-----------:|:--------------------------------------------------------------------------------------------------:|:-------------:|
+|Disciplina|Entende-se por disciplina o conjunto de estudos e de atividades correspondentes a um programa
+de ensino, definidos a partir de ementas, com um mínimo prefixado de horas, integralizados por um total de créditos. O programa de cada disciplina, sob a forma de plano de ensino, é elaborado pelo professor da disciplina e aprovado pelo Colegiado do Curso.||
+|Disciplinas do curso|As matérias dos currículos dos cursos são definidas pelas respectivas ementas e programas ministrados na forma de disciplinas.|
 
 ***
 
@@ -51,11 +66,17 @@
 
 ####G
 
+| Termo| Descrição |  |
+|:-----------:|:--------------------------------------------------------------------------------------------------:|:-------------:|
+|Grade Horária|Relação entre as disciplinas, horários e dias em que o aluno está matriculado.||
 
 ***
 
 ####H
 
+| Termo| Descrição |  |
+|:-----------:|:--------------------------------------------------------------------------------------------------:|:-------------:|
+|Histórico Escolar|Documento que informa sobre a vida acadêmica, desde o ingresso na UnB, permitindo acompanhar a situação e o progresso do estudante no curso.||
 
 ***
 
@@ -76,6 +97,11 @@
 ***
 
 ####M
+
+| Termo| Descrição | Valores Válidos |
+|:-----------:|:--------------------------------------------------------------------------------------------------:|:-------------:|
+|Menção|Nota de referência do aluno. |SS = Superior  (9,0 a 10), MS = Médio Superior (7,0 a 8,9), MM = Médio Inferior (3,0 a 4,9), II = Inferior (0,1 a 2,9), SR = Sem Rendimento (Zero)|
+
 
 ***
 
