@@ -32,7 +32,12 @@
 
 2. O usuário informa quantos semestres possui completos;
 
-3. O sistema apresenta os campos para que o usuário insira seu histórico [P1_2];
+3. O sistema apresenta os campos para que o usuário insira seu histórico [P1_2]. Os seguintes campos são disponibilizados quanto a cada disciplina:
+
+> * Número de créditos;
+> * Nome;
+> * Tipo;
+> * Menção final;
 
 4. O usuário insere o histórico de todas as matérias que já realizou;
 
