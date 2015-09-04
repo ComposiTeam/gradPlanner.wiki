@@ -9,13 +9,13 @@
 ### 2. Pré-condições
 
 
-1.	Usuário possui o perfil “Aluno” ;
+1)	Usuário possui o perfil “Aluno” ;
 
-2.	Operação disponível nos seguintes casos:
+2)	Operação disponível nos seguintes casos:
 
-> 2.1.	O usuário está logado;
+    2.1	O usuário está logado;
 
-> 2.2.	O usuário ainda não possui histórico registrado;
+    2.2	O usuário ainda não possui histórico registrado;
 
 
 ### 3. Fluxo de Execução
@@ -24,38 +24,39 @@
 
 ### 3.1 Fluxo Básico
 
-1. O sistema apresenta duas opções para inserir o histórico [P1_1]:
+1) O sistema apresenta duas opções para inserir o histórico [P1_1]:
 
 
-> 1.1 Inserir manualmente;
+    1.1 Fluxo Alternativo: Inserir manualmente;
 
-> 1.2. Extrair do MW.
+    1.2 Fluxo Alternativo: Extrair do MW.
 
 
-2. O usuário informa quantos semestres possui completos;
+2) O usuário informa quantos semestres possui completos;
 
-3. O sistema apresenta cinco possibilidades de inserção de disciplinas para cada semestre que o aluno informou no passo 2.  Cada grupo de disciplinas de um semestre é separado por algum agrupador. Os seguintes campos são disponibilizados quanto a cada disciplina:
+3) O sistema apresenta cinco possibilidades de inserção de disciplinas para cada semestre que o aluno informou no passo 2.  Cada grupo de disciplinas de um semestre é separado por algum agrupador. Os seguintes campos são disponibilizados quanto a cada disciplina:
 
-> * Número de créditos;
-> * Nome;
-> * Tipo;
-> * Menção final.
+* Número de créditos;
+* Nome;
+* Tipo;
+* Menção final.
 
-> 3.1 Fluxo Alternativo: O usuário registra disciplinas a mais;
 
-4. O usuário insere o histórico de todas as matérias que já realizou;
+    3.1 Fluxo Alternativo: O usuário registra disciplinas a mais;
 
-5. O usuário opta por prosseguir;
+4) O usuário insere o histórico de todas as matérias que já realizou;
 
-6. O sistema apresenta a opção de registrar monitorias e projetos que o aluno já realizou;
+5) O usuário opta por prosseguir;
 
-7. O usuário preenche o formulário (optativo);
+6) O sistema apresenta a opção de registrar monitorias e projetos que o aluno já realizou;
 
-8. O usuário salva o histórico;
+7) O usuário preenche o formulário (optativo);
 
-> 8.1 O usuário cancela a operação.
+8) O usuário salva o histórico;
 
-> 8.2 O usuário volta para o cadastro do histórico. Passo 1.
+    8.1 Fluxo Alternativo: O usuário cancela a operação.
+
+    8.2 Fluxo Alternativo: O usuário volta para o cadastro do histórico. Passo 1.
 
 
 ### 3.2 Fluxos Alternativos
