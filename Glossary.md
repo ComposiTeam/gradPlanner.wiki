@@ -49,9 +49,11 @@ UNIVERSIDADE DE BRASÍLIA. Guia do Calouro. Disponível em: <http://www.unb.br/a
 
 | Termo| Descrição |  |
 |:-----------:|:--------------------------------------------------------------------------------------------------:|:-------------:|
-|Disciplina|Entende-se por disciplina o conjunto de estudos e de atividades correspondentes a um programa
-de ensino, definidos a partir de ementas, com um mínimo prefixado de horas, integralizados por um total de créditos. O programa de cada disciplina, sob a forma de plano de ensino, é elaborado pelo professor da disciplina e aprovado pelo Colegiado do Curso.||
+|Disciplina|Entende-se por disciplina o conjunto de estudos e de atividades correspondentes a um programa de ensino, definidos a partir de ementas, com um mínimo prefixado de horas, integralizados por um total de créditos.O programa de cada disciplina, sob a forma de plano de ensino, é elaborado pelo professor da disciplina e aprovado pelo Colegiado do Curso.||
 |Disciplinas do curso|As matérias dos currículos dos cursos são definidas pelas respectivas ementas e programas ministrados na forma de disciplinas.|
+|Disciplinas obrigatórias| As disciplinas obrigatórias são aquelas em que o estudante deverá ser matriculado e aprovado, ou ter obtido aproveitamento de estudos, para fins de integralização curricular do curso.||
+|Disciplinas optativas|As disciplinas optativas são aquelas integrantes do currículo do curso cujos créditos, em caso de aprovação, são considerados para fins de integralização curricular. O aluno pode escolher, da lista de disciplinas optativas do seu curso, aquelas ofertadas pelo próprio departamento ou ofertadas por outros departamentos.||
+|Disciplinas de módulo livre|As disciplinas de módulo livre de um curso são todas as disciplinas de graduação que não são de abrangência restrita e que não constam no currículo do curso. Os créditos a integralizar em módulo livre são referentes às disciplinas ou atividades que não estão na lista de disciplinas obrigatórias nem de optativas do seu curso, porém estão previstas e oferecidas pela UnB. As disciplinas cursadas em módulo livre podem somar ao total de créditos exigidos para o curso, desde que estejam no limite máximo permitido pelo respectivo currículo.||
 
 ***
 
@@ -130,6 +132,10 @@ de ensino, definidos a partir de ementas, com um mínimo prefixado de horas, int
 ***
 
 ####T
+
+| Termo| Descrição |  |
+|:-----------:|:--------------------------------------------------------------------------------------------------:|:-------------:|
+|Total de créditos| Cada curso possui um total de créditos que deve ser considerado para a conclusão do curso de gradução.||
 
 ***
 
