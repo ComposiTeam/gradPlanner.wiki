@@ -26,18 +26,22 @@
 
 1. O sistema apresenta duas opções para inserir o histórico [P1_1]:
 
+
 > 1.1 Inserir manualmente;
 
-> 1.2. Extrair do MW;
+> 1.2. Extrair do MW.
+
 
 2. O usuário informa quantos semestres possui completos;
 
-3. O sistema apresenta os campos para que o usuário insira seu histórico [P1_2]. Os seguintes campos são disponibilizados quanto a cada disciplina:
+3. O sistema apresenta cinco possibilidades de inserção de disciplinas para cada semestre que o aluno informou no passo 2.  Cada grupo de disciplinas de um semestre é separado por algum agrupador. Os seguintes campos são disponibilizados quanto a cada disciplina:
 
 > * Número de créditos;
 > * Nome;
 > * Tipo;
-> * Menção final;
+> * Menção final.
+
+> 3.1 Fluxo Alternativo: O usuário registra disciplinas a mais;
 
 4. O usuário insere o histórico de todas as matérias que já realizou;
 
@@ -47,7 +51,7 @@
 
 7. O usuário preenche o formulário (optativo);
 
-8. O usuário salva o histórico.
+8. O usuário salva o histórico;
 
 > 8.1 O usuário cancela a operação.
 
