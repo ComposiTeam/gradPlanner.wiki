@@ -63,6 +63,10 @@ UNIVERSIDADE DE BRASÍLIA. Guia do Calouro. Disponível em: <http://www.unb.br/a
 
 ####F
 
+| Termo| Descrição |  |
+|:-----------:|:--------------------------------------------------------------------------------------------------:|:-------------:|
+|Fluxo do curso| O fluxo de um curso consiste da lista de disciplinas obrigatórias e algumas das disciplinas optativas, recomendadas pela coordenação pedagógica do curso, organizadas por semestre, para facilitar e orientar a oferta de disciplinas e a matrícula no período.||
+
 ***
 
 
@@ -100,10 +104,12 @@ UNIVERSIDADE DE BRASÍLIA. Guia do Calouro. Disponível em: <http://www.unb.br/a
 
 ####M
 
-| Termo| Descrição | Valores Válidos |
+| Termo| Descrição | Valores Válidos/Sigla |
 |:-----------:|:--------------------------------------------------------------------------------------------------:|:-------------:|
 |Menção|Nota de referência do aluno. |SS = Superior  (9,0 a 10), MS = Médio Superior (7,0 a 8,9), MM = Médio Inferior (3,0 a 4,9), II = Inferior (0,1 a 2,9), SR = Sem Rendimento (Zero)|
-
+|Matrícula Web| O sistema de Matrícula Web (também conhecido como MW) é o sistema da UnB no qual são realizadas as solicitações de matrícula nas disciplinas e que permite ao estudante visualizar sua grade horária e seu histórico escolar.|MW|
+|Monitoria| A monitoria se define como um processo acadêmico por meio do qual alunos auxiliam alunos regularmente matriculados na situação de ensino-aprendizagem. Assim, monitores de uma disciplina são alunos de graduação que já
+obtiveram aprovação na disciplina e oferecem apoio pedagógico ao professor da disciplina e aos alunos.||
 
 ***
 
