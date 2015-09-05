@@ -43,6 +43,7 @@ A partir deste planejamento iterativo, a aplicação do Processo Unificado Ágil
 |||Produzir protótipos||
 
 Cronograma de Refinamentos
+
 |Fase|Iteração|Artefato|Responsável|
 |--------|------|---------------------------------------------------|----------|---------|
 |Concepção|01|-|-|
@@ -52,7 +53,7 @@ Cronograma de Refinamentos
 |||[Glossary](Glossary)|Felipe|
 |||[Model Use Case](Model Use Case)|Todos|
 |||[Supplementary Specifications](Supplementary Specifications)|Tainara|
-|||[Domain Model](Domain Model)|Felipe|
+||04|[Domain Model](Domain Model)|Felipe|
 |||[Project Model](Project Model)|Gustavo|
 
 ### 4. BurnDown
