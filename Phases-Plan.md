@@ -7,8 +7,13 @@ A partir deste planejamento iterativo, a aplicação do Processo Unificado Ágil
 
 #### 1.1 Visão Geral
 
-Este projeto será composto por três fases: Concepção, Elaboração e Construção.
+Este projeto foi idealizado para que comporte a aplicação de variados padrões de projeto visando o aprendizado dos alunos envolvidos na disciplina de Desenho de Software da Universidade de Brasília do curso de Engenharia de Software. A literatura principal utilizada é o livro "Utilizando UML e Padrões" de Craig Larman. Nele, é definido um processo de desenvolvimento cujo aspecto principal da discussão gira em torno da análise e projeto orientados a objetos (A/P00). A intenção é que se crie um software bem projetado, robusto e manutenível, usando tecnlogias orientadas a objetos (LARMAN, 2007).
+
+A abordagem ágil para o **Processo Unificado** é utilizada, dada sua natureza flexível. Deste modo, o projeto é composto por iterações que trazem além do projeto, incrementos de software. Este projeto será composto por três fases: Concepção, Elaboração e Construção.
+
 O foco da fase de concepção estará na verificação da viabilidade do projeto onde serão utilizadas ferramentas para tal investigação. Não se trata de uma fase de "requisitos" como seria em um ciclo de vida cascata. O projeto não é interrompido caso todos os requisitos não tenham sido identificados. De igual modo, a elaboração também não é uma fase restrita aos requisitos. Seu objetivo central está na implementação da arquitetura central e mitigação dos riscos identificados na fase anterior. 
+
+Na fase de Construção este projeto estará focado em aplicar padrões GRASP e GOF de modo à guiar a atribuição de responsabilidades a objetos (LARGMAN, 2007; pg. 295).
 
 #### 1.2 Critérios de Avaliação para Execução das Atividades
 
