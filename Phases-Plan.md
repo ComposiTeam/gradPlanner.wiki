@@ -13,9 +13,13 @@ A partir deste planejamento iterativo, a aplicação do Processo Unificado Ágil
 
 
 
-| Fase | Iteração | Objetivo | Casos de Uso | Artefatos Iniciados | Artefatos Refinados | Início | Fim | Papéis|
-|-------|---------|------------|-------------------|-------------|-------------|------|------|-----------------|
-|Concepção| 01|Conceber o escopo do produto, a visão e o caso de negócio||[Vision Document](Vision Document) [Glossary](Glossary) [Model Use Case](Model Use Case) [Supplementary Specifications] (Supplementary Specifications) [Phases Plan](Phases Plan)||14/08|28/08|
+| Fase | Objetivo |Iteração | Casos de Uso | Artefatos Iniciados | Artefatos Refinados | Período |
+|-------|--------------------------------|-------------|--------|----------------|----------------|------------|
+|_Concepção_| Conceber o escopo do produto, a visão e o caso de negócio|01||[Phases Plan](Phases Plan), [Vision Document](Vision Document), [Glossary](Glossary)||14/08 a 21/08|
+|||02||[Main Involved Requests](Main Involved Requests), [Supplementary Specifications] (Supplementary Specifications), [Model Use Case](Model Use Case)|[Glossary](Glossary), [Vision Document](Vision Document)|21/08 a 28/08|
+|_Elaboração_|Testar e programar a arquitetura de alto risco; Estabilizar os requisitos;  Mitigar ou retirar os riscos|03||[Domain Model](Domain Model), [Project Model](Project Model)|[Vision Document](Vision Document), [Glossary](Glossary), [Model Use Case](Model Use Case), [Supplementary Specifications] (Supplementary Specifications)|28/08 a 04/09|
+|||04||[Data Model](Data Model),[Test Model](Test Model),[Prototypes](Prototypes)|[Domain Model](Domain Model), [Project Model](Project Model)|04/09 a 11/09|
+
 ###3. Cronograma
 
 C<link do gantter>
