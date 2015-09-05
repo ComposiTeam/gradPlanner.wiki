@@ -1,11 +1,14 @@
 
 ###1. Introdução
 
-O documento Plano de Iteração descreve os detalhes das iterações do projeto Facool. Neste documento estão abordadas as variáveis de tempo e escopo de atividades; são elas: tarefas, iterações, fases, artefatos, casos de uso, sprints e objetivos. É apresentado o cronograma utilizado para orientação e organização da equipe.
+O documento Plano de Iteração descreve os detalhes das iterações do projeto GradPlanner. Neste documento estão abordadas as variáveis de tempo e escopo de atividades; são elas: tarefas, iterações, fases, artefatos, casos de uso, sprints e objetivos. É apresentado o cronograma utilizado para orientação e organização da equipe.
 
-A partir deste planejamento iterativo, a aplicação do Processo Unificado Ágil de Larman é percebido pela equipe e por aqueles que a acompanharem. 
+A partir deste planejamento iterativo, a aplicação do Processo Unificado Ágil de Craig Larman é percebido pela equipe e por aqueles que a acompanharem. 
 
 #### 1.1 Visão Geral
+
+Este projeto será composto por três fases: Concepção, Elaboração e Construção.
+O foco da fase de concepção estará na verificação da viabilidade do projeto onde serão utilizadas ferramentas para tal investigação. Não se trata de uma fase de "requisitos" como seria em um ciclo de vida cascata. O projeto não é interrompido caso todos os requisitos não tenham sido identificados. De igual modo, a elaboração também não é uma fase restrita aos requisitos. Seu objetivo central está na implementação da arquitetura central e mitigação dos riscos identificados na fase anterior. 
 
 #### 1.2 Critérios de Avaliação para Execução das Atividades
 
