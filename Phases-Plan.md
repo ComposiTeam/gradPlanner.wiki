@@ -26,7 +26,7 @@ A partir deste planejamento iterativo, a aplicação do Processo Unificado Ágil
 |--------|------|---------------------------------------------------|----------|---------|
 |Concepção|01|Definir tema do projeto|Todos|
 |||Selecionar ferramentas e tecnologias|Gustavo|
-|||Elaborar versão inicial do cronograma|Tainara|
+|||Elaborar cronograma|Tainara|
 |||Identificar o problema (Fishbone)|Felipe|
 |||Planejar gerenciamento do projeto|Todos|
 ||02|Elaborar questionário para os alunos|Gustavo e Tainara|
@@ -36,7 +36,24 @@ A partir deste planejamento iterativo, a aplicação do Processo Unificado Ágil
 |||Identificar requisitos não-funcionais|Felipe|
 |Elaboração|03|Especificar casos de uso|Gustavo, Felipe e Tainara|
 |||Elaborar modelo de domínio|Tainara|
-|||
+|||Elaborar diagrama de classes||
+|||Elaborar digrama de interação||
+|||Elaborar diagrama de pacotes||
+||04|Modelar o banco de dados||
+|||Produzir protótipos||
+
+Cronograma de Refinamentos
+|Fase|Iteração|Artefato|Responsável|
+|--------|------|---------------------------------------------------|----------|---------|
+|Concepção|01|-|-|
+||02|[Glossary](Glossary)|Gustavo|
+|||[Vision Document](Vision Document)|Tainara|
+|Elaboração|03|[Vision Document](Vision Document)|Gustavo|
+|||[Glossary](Glossary)|Felipe|
+|||[Model Use Case](Model Use Case)|Todos|
+|||[Supplementary Specifications](Supplementary Specifications)|Tainara|
+|||[Domain Model](Domain Model)|Felipe|
+|||[Project Model](Project Model)|Gustavo|
 
 ### 4. BurnDown
 
