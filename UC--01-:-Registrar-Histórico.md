@@ -63,4 +63,4 @@
 
 ### 4. Protótipo de Interface
 
-![oi](https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRZnDxD9nw2eOVB1n2UNQNxyEU3FtsSrV4L5Tv49gax7RFc0Ts4mc3yo0xIqw)
+![oi](https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/UML_Use_Case_diagram.svg/2000px-UML_Use_Case_diagram.svg.png)
