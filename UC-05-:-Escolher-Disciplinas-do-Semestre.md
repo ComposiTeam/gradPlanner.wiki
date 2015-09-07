@@ -12,6 +12,7 @@ O histórico escolar do aluno deve estar devidamente disponível para o sistema 
 
 1.	Usuário possui o perfil “Aluno” ;
 2.	Operação disponível nos seguintes casos:
+
      2.1 O usuário está logado
      2.2 O usuário já possui o histórico escolar registrado.
 
