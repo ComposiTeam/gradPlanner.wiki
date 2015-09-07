@@ -15,7 +15,7 @@
 
     2.1)	O usuário está logado;
     
-    2.2)	O sistema [MW](https://github.com/ComposiTeam/gradPlanner/wiki/Glossary#m) está disponível;
+    2.2)	O sistema MW está disponível;
 
     2.3)	A matrícula informada pelo aluno deve ser válida bem como a senha do MW.
 
