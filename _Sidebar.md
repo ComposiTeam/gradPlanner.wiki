@@ -1,4 +1,4 @@
-# Disciplines
+# AUP DISCIPLINES
 
 ## Project Management
 
