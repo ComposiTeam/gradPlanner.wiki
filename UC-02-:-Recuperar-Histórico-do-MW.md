@@ -33,10 +33,18 @@
 
 5) O sistema mantém informado o usuário sobre o andamento do processo;
 
-6) O sistema exibe os dados recuperados.
+6) O sistema informa que o processo foi concluído;
+
+7) O sistema exibe os dados recuperados.
+
+8) O caso de uso é encerrado.
 
 ### 3.2 Fluxos Alternativos
 
-Nenhum.
+Nenhum fluxo alternativo é possível neste caso de uso.
+
+#### 4. Pós Condições
+
+* As informações do histórico do aluno estarão disponíveis para utilização na [simulação do IRA](https://github.com/ComposiTeam/gradPlanner/wiki/UC-03-:-Simular-IRA)
 
 ### 4. Protótipo de Interface
