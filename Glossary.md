@@ -88,6 +88,10 @@ UNIVERSIDADE DE BRASÍLIA. Guia do Calouro. Disponível em: <http://www.unb.br/a
 
 ####I
 
+| Termo| Descrição | Valores Válidos|
+|:-----------:|:--------------------------------------------------------------------------------------------------:|:-------------:|
+| IRA |O IRA é o índice calculado com base nos créditos cursados pelos estudantes, bem como as menções obtidas por eles nas disciplinas em questão. Cada menção tem um peso: SS=5, MS=4, MM=3, MI=2, II=1, SR=0. Assim, se o aluno obtiver apenas menções SS em seu currículo seu IRA será 5,0. Diz-se que cada menção "puxa" o IRA para o valor do seu peso. Um IRA entre 3,0 e 4,0 é médio, acima disso é alto e abaixo de 3,0 é baixo.| Ele varia de 0,0 a 5,0.|
+
 ***
 
 ####J
