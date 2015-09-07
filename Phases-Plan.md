@@ -50,7 +50,7 @@ Na fase de Construção este projeto estará focado em aplicar padrões GRASP e 
 ||04|Modelar o banco de dados||
 |||Produzir protótipos||
 
-Cronograma de Refinamentos
+###4. Cronograma de Refinamentos
 
 |Fase|Iteração|Artefato|Responsável|
 |--------|------|---------------------------------------------------|----------|---------|
