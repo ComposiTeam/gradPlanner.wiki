@@ -10,11 +10,10 @@
 O histórico escolar do aluno deve estar devidamente disponível para o sistema de forma que seja possível identificar as matérias que o aluno deva cursar e as matérias pendentes para sua formação.
 
 
-1.	Usuário possui o perfil “” ;
+1.	Usuário possui o perfil “Aluno” ;
 2.	Operação disponível nos seguintes casos:
-a.	
-b.	
-3.
+a.	O usuário está logado
+b.	O usuário já possui o histórico escolar registrado.
 
 ### 3. Fluxo de Execução
 
