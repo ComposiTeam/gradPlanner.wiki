@@ -2,7 +2,7 @@
 
 ### 1. Introdução
 
-**Ator Principal: Aluno 
+**Ator Principal:** Aluno 
 
 **Descrição:** Este caso de uso descreve os procedimentos para que o sistema possa obter dados do histórico do aluno a partir do MW.
 
