@@ -190,7 +190,11 @@ obtiveram aprovação na disciplina e oferecem apoio pedagógico ao professor da
 
 ####D
 
-
+| Termo| Descrição |Sigla|
+|:-----------:|:---------------------------------------------------------------------------------------------------:|--------|
+|Diagrama de Sequência de Sistema|É uma figura que mostra, para um cenário específico de um caso de uso, os eventos que os atores externos geram, sua ordem e os eventos entre sistemas. Todos os sistemas são tratados como caixa-preta; a ênfase do diagrama está nos eventos que cruzam a fronteira do sistema de atores para sistemas (LARMAN, 2007).|DSS|
+|Diagrama de Classes| É uma representação da estrutura e relações das classes que servem de modelo para objetos. É uma modelagem muito útil para o desenvolvimento de sistemas, pois define todas as classes que o sistema necessita possuir e é a base para a construção dos diagramas de comunicação, sequência e estados.||
+|Diagrama de Casos de Uso|O diagrama de caso de uso descreve a funcionalidade proposta para um novo sistema que será projetado, é uma excelente ferramenta para o levantamento dos requisitos funcionais do sistema. Segundo Ivar Jacobson, podemos dizer que um caso de uso é um "documento narrativo que descreve a sequência de eventos de um ator que usa um sistema para completar um processo".||
 ***
 
 ####E
@@ -261,6 +265,10 @@ obtiveram aprovação na disciplina e oferecem apoio pedagógico ao professor da
 ***
 
 ####U
+
+| Termo| Descrição |
+|:-----------:|:--------------------------------------------------------------------------------------------------:|
+|UML|Na área de Engenharia de Software, a Linguagem de Modelagem Unificada (do inglês, UML - Unified Modeling Language) é uma linguagem de modelagem que permite representar um sistema de forma padronizada. A UML permite que desenvolvedores visualizem os produtos de seus trabalhos em diagramas padronizados.|
 
 ***
 
