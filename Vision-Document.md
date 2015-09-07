@@ -43,3 +43,14 @@ Esse documento de visão está dividido em seções específicas que determinam:
 O problema a ser tratado pela solução técnica é que os estudantes estão com indisponibilidade de informações relevantes que se referem à matrícula em disciplinas e com a falta de organização e planejamento acabam obtendo um mal aproveitamento do semestre. As causa-raízes desse problema estão descritas no diagrama de Fishbone na figura abaixo: 
 
 ![Diagrama de Fishbone](http://i61.tinypic.com/33w04js.png)
+
+# 3. Descrições dos Envolvidos e Usuários
+
+Nesta seção será apresentado quem são os envolvidos no projeto, será especificado o que eles representam e quais são suas responsabilidades. 
+
+## 3.1 Resumo dos Envolvidos
+A tabela abaixo apresenta quem são os envolvidos, traz uma breve descrição sobre eles e quais são suas devidas responsabilidades no projeto:
+
+| Nome| Descrição| Responsabilidades|
+|:---:|:--------:|:----------------:|
+| Aluno de Graduação| Os alunos de graduação são os maiores fornecedores de requisitos e são esses que participarão de todo o desenvolvimento desde a elicitação à concepção do produto.| Fornecer requisitos funcionais e não funcionais, validar o produto, negociar mudanças, negociar o escopo.|
