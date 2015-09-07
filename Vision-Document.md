@@ -41,4 +41,5 @@ Esse documento de visão está dividido em seções específicas que determinam:
 ## 2.1 Descrição do Problema
 
 O problema a ser tratado pela solução técnica é que os estudantes estão com indisponibilidade de informações relevantes que se referem à matrícula em disciplinas e com a falta de organização e planejamento acabam obtendo um mal aproveitamento do semestre. As causa-raízes desse problema estão descritas no diagrama de Fishbone na figura abaixo: 
-![Diagrama de Fishbone](https://drive.google.com/open?id=0B2mMobPg2a0RRWVxdGFZZkdraWM)
+
+![Diagrama de Fishbone](http://i61.tinypic.com/33w04js.png)
