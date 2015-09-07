@@ -54,3 +54,19 @@ A tabela abaixo apresenta quem são os envolvidos, traz uma breve descrição so
 | Nome| Descrição| Responsabilidades|
 |:---:|:--------:|:----------------:|
 | Aluno de Graduação| Os alunos de graduação são os maiores fornecedores de requisitos e são esses que participarão de todo o desenvolvimento desde a elicitação à concepção do produto.| Fornecer requisitos funcionais e não funcionais, validar o produto, negociar mudanças, negociar o escopo.|
+| Desenvolvedores| Os desenvolvedores do GradPlanner devem ter conhecimento do que é possível ou não agregar à ferramenta procurando desenvolver uma interface que possua excelência em usabilidade para seus usuários.|Implementar a solução e negociar o escopo. |
+| Analista de Requisitos| O analista de requisitos tem como papel principal elicitar, compreender e analisar todos os requisitos que o sistema deve atender.| Elicitar requisitos funcionais e não funcionais, negociar o escopo. | 
+| Desenvolvedores MatriculaWeb| Os desenvolvedores do MatriculaWeb colaborativamente devem disponibilizar informações que agregarão funcionalidades a aplicação buscando melhorar a utilidade do produto para o cliente.|  Disponibilizar informações. |
+
+Tabela 1: Descrição e Responsabilidade dos envolvidos.
+
+## 3.2 Resumo dos usuários
+
+A tabela abaixo apresenta os possíveis usuários da solução, uma breve descrição do seu perfil, descrição de suas responsabilidades e os stakeholders que os representam.
+
+| Nome| Descrição| Responsabilidades| Envolvidos|
+|:---:|:--------:|:----------------:|:---------:|
+| Aluno de Graduação Veterano| O aluno veterano é o principal usuário do sistema, dado que o processo de matrícula é voltado à ele. | | Aluno de Graduação|
+| Aluno de Graduação Calouro| O aluno calouro usufrui principalmente de funcionalidades do sistema voltadas ao planejamento do semestre, visto que calouros não podem mexer na grade sem o auxílio de um coordenador.
+| | Aluno de Graduação|
+| Professor de Graduação| Os professores podem estar fornecendo uma descrição detalhada da abordagem da disciplina.| | |
