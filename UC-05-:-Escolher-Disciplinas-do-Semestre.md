@@ -2,7 +2,7 @@
 
 ### 1. Introdução
 
-**Ator Principal:** 
+**Ator Principal:** Aluno
 
 **Descrição:** Este caso de uso descreve os procedimentos para o sistema realizar a escolha das disciplinas a serem incluídas na matrícula para o aluno.
 
