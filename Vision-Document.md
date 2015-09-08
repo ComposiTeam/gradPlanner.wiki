@@ -67,6 +67,5 @@ A tabela abaixo apresenta os possíveis usuários da solução, uma breve descri
 | Nome| Descrição| Responsabilidades| Envolvidos|
 |:---:|:--------:|:----------------:|:---------:|
 | Aluno de Graduação Veterano| O aluno veterano é o principal usuário do sistema, dado que o processo de matrícula é voltado à ele. | | Aluno de Graduação|
-| Aluno de Graduação Calouro| O aluno calouro usufrui principalmente de funcionalidades do sistema voltadas ao planejamento do semestre, visto que calouros não podem mexer na grade sem o auxílio de um coordenador.
-| | Aluno de Graduação|
+| Aluno de Graduação Calouro| O aluno calouro usufrui principalmente de funcionalidades do sistema voltadas ao planejamento do semestre, visto que calouros não podem mexer na grade sem o auxílio de um coordenador.| | Aluno de Graduação|
 | Professor de Graduação| Os professores podem estar fornecendo uma descrição detalhada da abordagem da disciplina.| | |
