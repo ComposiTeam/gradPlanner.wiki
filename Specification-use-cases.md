@@ -18,5 +18,5 @@ Ator: Aluno
 ### Categoria: Básico
 
 Ator: Sistema
-* [UC 01: Cadastrar usuário](https://github.com/ComposiTeam/gradPlanner/wiki/UC-02:-Registrar-usu%C3%A1rio)
+* [UC 01: Cadastrar usuário](https://github.com/ComposiTeam/gradPlanner/wiki/UC-01:-Registrar-usu%C3%A1rio)
 * [UC 02: Retirar Dados do MW](https://github.com/ComposiTeam/gradPlanner/wiki/UC-01:-Retirar-Dados-do-MW)
