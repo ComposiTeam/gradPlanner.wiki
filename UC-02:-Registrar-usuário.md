@@ -2,19 +2,12 @@
 
 **Ator Principal:** Aluno
 
-**Descrição:** Este caso de uso descreve os procedimentos para 
+**Descrição:** Este caso de uso é utilizado por todos os alunos que queiram ter acesso ao sistema e suas funcionalidades.
 
 ### 2. Pré-condições
 
 
-1)	Usuário possui o perfil “Aluno” ;
-
-2)	Operação disponível nos seguintes casos:
-
-    2.1	O usuário está logado;
-
-    2.2	O usuário ainda não possui histórico registrado;
-
+1)	Não há pré-condicões para utilizar esse caso de uso.
 
 ### 3. Fluxo de Execução
 
@@ -22,39 +15,22 @@
 
 ### 3.1 Fluxo Básico
 
-1) O sistema apresenta duas opções para inserir o histórico [P1_1]:
+3.1.1 Este caso de uso é iniciado quando um aluno escolhe se cadastrar.
+3.1.2 O sistema apresenta o formulário mínimo de cadastro requisitando os dados do aluno. 
+3.1.3 O Aluno preenche as informações solicitas.
+3.1.4 O Aluno escolhe preencher dados complementares. [FA01]
+3.1.5 O sistema confirma os dados preenchidos. [FE01] [FE01] [RN01] 
+3.1.6 O caso de uso é encerrado.
 
+3.1 Fluxos Alternativos: 
+ [FA01] - Cadastrar dados complementares
+O caso de uso cadastrar dados matricula web é utilizado.
 
-    1.1 Fluxo Alternativo: Inserir manualmente;
-
-    1.2 Fluxo Alternativo: Extrair do MW.
-
-
-2) O usuário informa quantos semestres possui completos;
-
-3) O sistema apresenta cinco possibilidades de inserção de disciplinas para cada semestre que o aluno informou no passo 2.  Cada grupo de disciplinas de um semestre é separado por algum agrupador. Os seguintes campos são disponibilizados quanto a cada disciplina:
-
-* Número de créditos;
-* Nome;
-* Tipo;
-* Menção final.
-
-
-    3.1 Fluxo Alternativo: O usuário registra disciplinas a mais;
-
-4) O usuário insere o histórico de todas as matérias que já realizou;
-
-5) O usuário opta por prosseguir;
-
-6) O sistema apresenta a opção de registrar monitorias e projetos que o aluno já realizou;
-
-7) O usuário preenche o formulário (optativo);
-
-8) O usuário salva o histórico;
-
-    8.1 Fluxo Alternativo: O usuário cancela a operação.
-
-    8.2 Fluxo Alternativo: O usuário volta para o cadastro do histórico. Passo 1.
+Fluxos de Exceção
+[FE01] - Dados com informações inválidas
+No passo 2.1.4. o sistema verifica se uma ou mais informações estão de acordo com os critérios de formato e/ou obrigatoriedade e exibe uma mensagem ao Aluno com o(s) campo(s) que foi/foram informado(s) incorretamente. O sistema retorna ao passo 2.1.1.
+[FE02] - Validação cadastrar email já existente.
+No passo 2.1.5. o sistema verifica se já existe um email cadastrado e informa uma mensagem de erro ao Oficial Superior. O sistema retorna ao passo 2.1.1.
 
 
 ### 3.2 Fluxos Alternativos
