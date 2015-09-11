@@ -19,11 +19,11 @@ Não há pré-condicões para utilizar esse caso de uso.
 * 3.1.2 O sistema apresenta o formulário mínimo de cadastro requisitando os dados do aluno. 
 * 3.1.3 O Aluno preenche as informações solicitas.
 * 3.1.4 O Aluno escolhe preencher dados complementares. [ [FA01] ] (https://github.com/ComposiTeam/gradPlanner/wiki/UC-02:-Registrar-usu%C3%A1rio#cadastrar-dados-complementares-fa01)
-* 3.1.5 O sistema confirma os dados preenchidos. [ [FE02] ](https://github.com/ComposiTeam/gradPlanner/wiki/UC-02:-Registrar-usu%C3%A1rio#dados-com-informa%C3%A7%C3%B5es-inv%C3%A1lidas-fe01) [ [FE01] ]() [RN01] 
+* 3.1.5 O sistema confirma os dados preenchidos. [ [FE01] ](https://github.com/ComposiTeam/gradPlanner/wiki/UC-01:-Registrar-usu%C3%A1rio#fe01-dados-com-informa%C3%A7%C3%B5es-inv%C3%A1lidas) [ [FE02] ](https://github.com/ComposiTeam/gradPlanner/wiki/UC-01:-Registrar-usu%C3%A1rio#fe02-valida%C3%A7%C3%A3o-cadastrar-email-j%C3%A1-existente) [RN01] 
 * 3.1.6 O caso de uso é encerrado.
 
 ## 3.1 Fluxos Alternativos: 
-#### Cadastrar dados complementares [FA01]
+#### [FA01] Cadastrar dados complementares 
   * O caso de uso cadastrar dados matricula web é utilizado.
 
 ## 3.2 Fluxos de Exceção
