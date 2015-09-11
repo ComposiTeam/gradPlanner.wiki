@@ -31,7 +31,3 @@
    * No passo 2.1.4. o sistema verifica se uma ou mais informações estão de acordo com os critérios de formato e/ou obrigatoriedade e exibe uma mensagem ao Aluno com o(s) campo(s) que foi/foram informado(s) incorretamente. O sistema retorna ao passo 2.1.1
 #### Validação cadastrar email já existente [FE02]
   * No passo 2.1.5. o sistema verifica se já existe um email cadastrado e informa uma mensagem de erro ao Oficial Superior. O sistema retorna ao passo 2.1.1.
-
-# 4. Protótipo de Interface
-
-![oi](https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/UML_Use_Case_diagram.svg/2000px-UML_Use_Case_diagram.svg.png)
