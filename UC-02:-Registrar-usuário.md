@@ -15,12 +15,12 @@
 
 ### 3.1 Fluxo Básico
 
-### 3.1.1 Este caso de uso é iniciado quando um aluno escolhe se cadastrar.
-### 3.1.2 O sistema apresenta o formulário mínimo de cadastro requisitando os dados do aluno. 
-### 3.1.3 O Aluno preenche as informações solicitas.
-3.1.4 O Aluno escolhe preencher dados complementares. [FA01]
-3.1.5 O sistema confirma os dados preenchidos. [FE01] [FE01] [RN01] 
-3.1.6 O caso de uso é encerrado.
+* 3.1.1 Este caso de uso é iniciado quando um aluno escolhe se cadastrar.
+* 3.1.2 O sistema apresenta o formulário mínimo de cadastro requisitando os dados do aluno. 
+* 3.1.3 O Aluno preenche as informações solicitas.
+* 3.1.4 O Aluno escolhe preencher dados complementares. [FA01]
+* 3.1.5 O sistema confirma os dados preenchidos. [FE01] [FE01] [RN01] 
+* 3.1.6 O caso de uso é encerrado.
 
 3.1 Fluxos Alternativos: 
  [FA01] - Cadastrar dados complementares
