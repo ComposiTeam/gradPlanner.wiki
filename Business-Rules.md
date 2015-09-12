@@ -81,11 +81,16 @@ Cada grupo de disciplinas de um semestre é separado por algum agrupador. Os seg
 |*Nome*|String de até 20 caracteres|Sim|-|
 |*Número de créditos*|Número com até dois dígitos|Sim|1,2,4,6,8,10,14 ou outros valores que possam ser inseridos pelo usuário|
 |*Tipo*|String de até 20 caracteres|Sim|ML, OBG, OPT|
-|* Menção final.*|Sigla com 2 caracteres| SR, II, MI, MM, MS, SS|
+|* Menção final.*|Sigla com 2 caracteres|Sim| SR, II, MI, MM, MS, SS|
 
 
+### RN07 - Mensagem de sucesso
 
+Em caso de operações realizadas com êxito, o sistema deve informar através da seguinte mensagem: "Operação realizada com sucesso.".
 
+### RN08 - Cancelar operação
+
+No caso de o usuário desejar cancelar uma operação em andamento, ele será questionado se deseja realmente fazê-lo com a seguinte mensagem: "Deseja cancelar a operação?". Ela será seguida das opções de "Sim" ou "Não".
 
 ## REFERÊNCIAS
 
