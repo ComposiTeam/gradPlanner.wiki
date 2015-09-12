@@ -54,10 +54,10 @@ Este caso de uso é iniciado quando um Aluno escolhe a opção registrar dados d
 ### 3.2 Fluxos de Exceção
 
 
-#### FA3.1 - Dados com informações inválidas 
+#### FE3.1 - Dados com informações inválidas 
 
-O sistema verifica se uma ou mais informações estão de acordo com os critérios de formato e/ou obrigatoriedade e exibe uma mensagem ao Aluno com o(s) campo(s) que foi/foram informado(s) incorretamente. O sistema retorna ao passo
+O sistema verifica se uma ou mais informações estão de acordo com os critérios de formato e/ou obrigatoriedade e exibe uma mensagem ao aluno com o(s) campo(s) que foi/foram informado(s) incorretamente. O sistema retorna ao passo 2.
 
-#### FA3.2 - E-mail já existente
+#### FE3.2 - E-mail já existente
 
-O sistema verifica se já existe um e-mail cadastrado e informa uma mensagem de erro. O sistema retorna ao passo 2 do fluxo principal.
+O sistema verifica se já existe um e-mail cadastrado e informa uma mensagem de erro [ [RN09] ](https://github.com/ComposiTeam/gradPlanner/wiki/Business-Rules#rn09---mensagem-de-erro). O sistema retorna ao Passo 2 do fluxo principal.
