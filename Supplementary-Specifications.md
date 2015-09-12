@@ -16,11 +16,11 @@ Serão expostos os requisitos distribuídos em funcionalidade, usabilidade, conf
 
 ***
 
-## Funcionalidade
+## 3. Funcionalidade
 
 Os requisitos funcionais são apresentados, em detalhe, através do documento de [Especificação de Casos de Uso](https://github.com/ComposiTeam/gradPlanner/wiki/Specification-use-cases).
 
-## Usabilidade 
+## 4. Usabilidade 
 
 As metas de usabilidade definidas por Preece et al (2013) foram utilizadas como fonte de metas para o GradPlanner.
 
@@ -40,7 +40,7 @@ O sistema deve permitir que o usuário entenda rapidamente como utilizar as func
 
 O sistema deve permitir que o usuário consiga acessar o sistema diversas vezes com a mesma facilidade da primeira vez.
 
-## Confiabilidade 
+## 5. Confiabilidade 
 
 O sistema deverá estar disponível pelo menos 99,5% do tempo todos os dias da semana.
 
@@ -52,13 +52,13 @@ O sistema não deverá permitir acesso não autorizado por parte de entidades ex
 
 As informações disponibilizadas no site deverão ser consistentes inequivocamente com aquelas contidas no banco de dados do sistema.
 
-## Desempenho
+## 6. Desempenho
 
 O tempo de resposta do site deverá ser o menor possível dadas as tecnologias utilizadas. 
 
 O tempo médio de transação de aproximadamente esperado é de no mínimo 1 segundos, e ao máximo 6 segundos. 
 
-## Suportabilidade
+## 7. Suportabilidade
 
 Quanto à suportabilidade o sistema deverá atender os critérios descritos abaixo.
 
@@ -70,7 +70,7 @@ O software será implementado seguindo o padrão Javadoc de folha de estilo e de
 
 Os navegadores suportados serão navegadores Internet Explorer, Safari, Opera, Firefox e Google Chrome.
 
-## Interface
+## 8. Interface
 
 O sistema apresentará uma interface agradável de fácil acesso e aderência aos moldes estéticos para típicas aplicações web. Isso a fim de facilitar o desempenho do usuário ao utilizar a solução. Cabe ressaltar que aplicação não terá suporte a plataforma mobile, sendo acessível apenas via browser. 
 
@@ -86,7 +86,7 @@ O sistema proposto necessita dos requisitos mínimos para funcionar corretamente
 
 Serão necessários os plugins: Macromedia Flash Player, Java Runtime Environment Standard Edition (Java SE), Adobe Acrobat Reader para os navegadores.
 
-## Padrões Aplicáveis
+## 9. Padrões Aplicáveis
 
 Quanto aos padrões aplicáveis no sistema, o mesmo deverá atender os critérios descritos abaixo.
 
