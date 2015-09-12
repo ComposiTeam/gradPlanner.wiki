@@ -64,7 +64,15 @@ O IRA será calculado a partir da seguinte fórmula:
 Onde:
 k = Fator
 
-### RN05 - Histórico de cada disciplina
+### RN05 - Dados do MW solicitados
+
+|Campo|Formato|Obrigatoriedade|Valor|
+|-----------|----------------------|--------|----------------|
+|Matrícula|String no formato 00/0000000|Sim|-|
+|Senha| String de 8 caracteres|Sim|-|
+
+
+### RN06 - Histórico de cada disciplina
 
 Cada grupo de disciplinas de um semestre é separado por algum agrupador. Os seguintes campos são disponibilizados quanto a cada disciplina:
 
