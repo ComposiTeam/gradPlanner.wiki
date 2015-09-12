@@ -1,3 +1,10 @@
+| Versão| Data| Descrição| Ator|
+|-------|---------|-----------------------------------------|------------|
+|_0.1_|07/09|Estrutura do documento|Tainara|
+|_0.2_|10/09|Levantamento dos requisitos não funcionais prioritários|Tainara|
+|_0.3_|11/09|Finalização do documento|Tainara
+|_1.0_|13/09|Revisão do documento| Gustavo|
+
 ### 1. Introdução
 	
 Este documento lista os requisitos que não foram especificados no modelo de caso de uso. Visa oferecer uma visão mais completa de quais são os requisitos não funcionais do projeto. 
