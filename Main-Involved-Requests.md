@@ -7,7 +7,7 @@
 |_0.3_|12/09|Interpretação das respostas obtidas|Tainara|
 |_1.0_|13/09|Revisão do documento| Tainara|
 
-### Introdução
+### 1. Introdução
 
 Nas primeiras reuniões do grupo ComposiTeam houve grande interesse em se trabalhar com o tema de processos de auxílio educacional no contexto da Faculdade UnB Gama por se tratar do ambiente de estudo do próprio time. Entretanto, foi percebido que era preciso investigar com maior afinco quais as reais necessidades dos estudantes deste meio para que então o projeto traçasse o seu perfil.
 Os pontos principais desta investigação/elicitação busca entender:
@@ -19,11 +19,11 @@ Os pontos principais desta investigação/elicitação busca entender:
 
 Dada a amplitude deste tema, o objetivo do questionário está em auxiliar na utilização da ferramenta **5W2H**. Esta será adaptada à investigação do **problema** durante fases futuras deste projeto.
 
-### Objetivo do artefato
+### 2. Objetivo do artefato
 
 Explicitar quais são as solicitações dos principais envolvidos em relação ao sistema que será desenvolvido bem como contém referências a qualquer tipo de fonte externa com a qual o sistema deve estar de acordo.
 
-### Questionário
+### 3. Questionário
 
 O questionário está disponível no link: http://goo.gl/forms/mwREuCbdgE
 
@@ -45,13 +45,13 @@ O questionário está disponível no link: http://goo.gl/forms/mwREuCbdgE
 
 ***
 
-### Análise das respostas
+### 4. Análise das respostas
 O resumo das respostas recebidas estão neste link: https://goo.gl/IkdnSu
 
 
 ***
 
-**Perfil dos Respondentes**
+#### 4. 1 Perfil dos Respondentes
 
 Os respondentes a este questionário são, em sua maioria, do 10° e 7° semestre. Quanto ao período, a maioria está entre o 4° e 6° período do curso de graduação. A maioria possui entre 100 a 150 créditos concluídos (38,1%) seguidos por aqueles que estão com 51 a 100 créditos concluídos (23,8%).
 
@@ -62,12 +62,18 @@ Os respondentes a este questionário são, em sua maioria, do 10° e 7° semestr
 
 ***
 
-**Feedback quanto às ferramentas atualmente utilizadas**
+#### 4.2 Feedback quanto às ferramentas atualmente utilizadas
 
+** Moodle **
 
+A grande maioria dos alunos, mais de 70%, consideram que a ferramenta Moodle é satisfatória. Muitas sugestões de aprimoramentos foram feitas. Em resumo, os alunos desejam uma solução mobile, fazer download em massa do material das matérias e poder se desmatricular das mesmas. Ou seja, para o contexto do projeto GradPlanner, as funcionalidades disponíveis no Moodle atendem satisfatoriamente aos alunos e, portanto, o GradPlanner não se envolverá em implementar funcionalidades ligadas à mesma.
 
 ![](https://github.com/ComposiTeam/Imagens/blob/master/Questionario/4.png)
 ![](https://github.com/ComposiTeam/Imagens/blob/master/Questionario/5.png)
+
+** Matrícula Web **
+
+Com relação ao Matrícula Web (MW), 50% dos alunos consideram-na insatisfatória seguida por 28,6% dos alunos que a consideram "muito insatisfatória". Neste caso, o GradPlanner estará voltado amplamente a servir o aluno nos pontos em que o MW se demonstra precário voltado sempre ao apoio ao seu processo de aprendizagem.
 
 ![](https://github.com/ComposiTeam/Imagens/blob/master/Questionario/6.png)
 ![](https://github.com/ComposiTeam/Imagens/blob/master/Questionario/7.png)
