@@ -44,7 +44,7 @@ A tabela abaixo apresenta as validações necessárias para o cadastro do aluno,
 |Telefone secundário|Número de até 9 dígitos|Não|-|
 |Curso de Graduação|String de até 20 dígitos|Sim|Engenharia de Software, Engenharia Eletrônica, Engenharia Aeroespacial, Engenharia Automotiva, Engenharia de Energia|
 
-RN02 -
+### RN02 -
 
 A tabela abaixo apresenta as validações necessárias para o cadastro dos dados do MW do aluno, ou seja, o mesmo deve possuir:
 
@@ -53,19 +53,31 @@ A tabela abaixo apresenta as validações necessárias para o cadastro dos dados
 |Número da matrícula|00/00000000|Sim|-|
 |Senha do MW| String de 8 caracteres|Sim|-|
 
-RN07 – Adição de disciplinas
+### RN03 – Adição de disciplinas
 
 O cliente não pode adicionar ao carrinho um item que esteja indisponível, ou seja, que a quantidade em estoque do mesmo esteja zerada.
 
 
-RN08 – Cálculo do IRA
+### RN04 – Cálculo do IRA
 
 O IRA será calculado a partir da seguinte fórmula:
-
-
-
 Onde:
 k = Fator
+
+### RN05 - Histórico de cada disciplina
+
+Cada grupo de disciplinas de um semestre é separado por algum agrupador. Os seguintes campos são disponibilizados quanto a cada disciplina:
+
+|Campo|Formato|Obrigatoriedade|Valor|
+|-----------|----------------------|--------|----------------|
+|*Nome*|String de até 20 caracteres|Sim|-|
+|*Número de créditos*|Número com até dois dígitos|Sim|1,2,4,6,8,10,14 ou outros valores que possam ser inseridos pelo usuário|
+|*Tipo*|String de até 20 caracteres|Sim|ML, OBG, OPT|
+|* Menção final.*|Sigla com 2 caracteres| SR, II, MI, MM, MS, SS|
+
+
+
+
 
 ## REFERÊNCIAS
 
