@@ -42,7 +42,7 @@ Este caso de uso é iniciado quando um Aluno escolhe a opção registrar dados d
 
 1) O usuário cancela a operação;
 
-2) O sistema solicita que o usuário confirme o interesse em cancelar a operação [[RN08]](https://github.com/ComposiTeam/gradPlanner/wiki/Business-Rules#rn08---cancelar-opera%C3%A7%C3%A3o);
+2) O sistema solicita que o usuário confirme o interesse em cancelar a operação [ [RN08] ](https://github.com/ComposiTeam/gradPlanner/wiki/Business-Rules#rn08---cancelar-opera%C3%A7%C3%A3o);
 
 3) O usuário confirma;
 
