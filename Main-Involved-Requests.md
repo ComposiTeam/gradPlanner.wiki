@@ -1,3 +1,23 @@
+### Histórico de Versões
+
+| Versão| Data| Descrição| Ator|
+|-------|---------|-----------------------------------------|------------|
+|_0.1_|04/09|Introdução do Documento|Tainara|
+|_0.2_|12/09|Elaboração da descrição do questionário|Tainara|
+|_0.3_|12/09|Interpretação das respostas obtidas|Tainara|
+|_1.0_|13/09|Revisão do documento| Tainara|
+
+### Introdução
+
+Nas primeiras reuniões do grupo ComposiTeam houve grande interesse em se trabalhar com o tema de processos de auxílio educacional no contexto da Faculdade UnB Gama por se tratar do ambiente de estudo do próprio time. Entretanto, foi percebido que era preciso investigar com maior afinco quais as reais necessidades dos estudantes deste meio para que então o projeto traçasse o seu perfil.
+Os pontos principais desta investigação/elicitação busca entender:
+
+* O nível de satisfação dos estudantes com a ferramentas administrativas da universidade: Moodle e Matrícula Web
+* Identificar as ferramentas de comunicação e gerenciamento de estudos utilizadas pelos estudantes.
+* Verificar se os estudantes utilizam ferramentas de gerenciamento do processo de aprendizagem no dia-a-dia;
+* Identificar à quais meios os alunos recorrem para obter orientação acadêmica.
+
+Dada a amplitude deste tema, o objetivo do questionário está em auxiliar na utilização da ferramenta **5W2H**. Esta será adaptada à investigação do **problema** durante fases futuras deste projeto.
 
 ### Objetivo do artefato
 
@@ -5,9 +25,55 @@ Explicitar quais são as solicitações dos principais envolvidos em relação a
 
 ### Questionário
 
-### Indicadores
+O questionário está disponível no link: http://goo.gl/forms/mwREuCbdgE
+
+* Forma das perguntas:
+
+  * Abertas;
+  * Fechadas (predominantemente) e;
+  * Mistas.
+
+* Conteúdo das perguntas:
+  
+  * Perguntas sobre padrões de ação;
+  * Perguntas dirigidas a comportamento presente ou passado.
+
+* Número de perguntas:
+  * Foi tomado o cuidado de não exceder a 30 perguntas pois é o limite sugerido na literatura;
+  * O interesse dos respondentes foi considerado para se tomar a decisão quanto ao número de perguntas;
+  * Foram definidas **20** perguntas ao todo.
+
+***
+
+### Análise das respostas
+O resumo das respostas recebidas estão neste link: https://goo.gl/IkdnSu
 
 
+***
+
+**Perfil dos Respondentes**
+
+Os respondentes a este questionário são, em sua maioria, do 10° e 7° semestre. Quanto ao período, a maioria está entre o 4° e 6° período do curso de graduação. A maioria possui entre 100 a 150 créditos concluídos (38,1%) seguidos por aqueles que estão com 51 a 100 créditos concluídos (23,8%).
+
+![](https://github.com/ComposiTeam/Imagens/blob/master/Questionario/1.jpg)
+![](https://github.com/ComposiTeam/Imagens/blob/master/Questionario/2.jpg)
+![](https://github.com/ComposiTeam/Imagens/blob/master/Questionario/3.jpg)
+
+
+***
+
+**Feedback quanto às ferramentas atualmente utilizadas**
+
+
+
+![](https://github.com/ComposiTeam/Imagens/blob/master/Questionario/4.png)
+![](https://github.com/ComposiTeam/Imagens/blob/master/Questionario/5.png)
+
+![](https://github.com/ComposiTeam/Imagens/blob/master/Questionario/6.png)
+![](https://github.com/ComposiTeam/Imagens/blob/master/Questionario/7.png)
+
+***
+
+**
 ### Referências
-
 WHTREEX. RUP 2003. Solicitações dos Principais Envolvidos. Disponível em: <http://www.wthreex.com/rup/process/artifact/ar_stnds.htm> Acessado em: 27 de agosto de 2015.
