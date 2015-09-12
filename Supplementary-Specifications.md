@@ -99,7 +99,7 @@ O software será implementado totalmente em inglês com exceção da interação
 Será utilizada a metodologia UML a modelagem do sistema.
 
 
-## REFERÊNCIAS
+## 10. REFERÊNCIAS
 
 PREECE,  J.;  ROGERS,  Y.;  SHARP,  H.Interaction  Design,  beyond  human-computer interaction.2ª ed. Wiley, 2006.
 
