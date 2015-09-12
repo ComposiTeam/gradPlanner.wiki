@@ -19,7 +19,8 @@ A tabela abaixo resume todas as regras de negócio do sistema.
 
 |Regra| Título|
 |--------|--------------------------------------------------|
-|RN01|
+|RN01|Dados do cadastro do usuário|
+|RN02|Dados do Matrícula Web (MW)|
 
 
 ### RN01 – Dados do cadastro do usuário
@@ -41,7 +42,16 @@ A tabela abaixo apresenta as validações necessárias para o cadastro do aluno,
 |Telefone principal|Número de até 9 dígitos|Sim|-|
 |DDD secundário|Número de 2 dígitos|Não|-|
 |Telefone secundário|Número de até 9 dígitos|Não|-|
+|Curso de Graduação|String de até 20 dígitos|Sim|Engenharia de Software, Engenharia Eletrônica, Engenharia Aeroespacial, Engenharia Automotiva, Engenharia de Energia|
 
+RN02 -
+
+A tabela abaixo apresenta as validações necessárias para o cadastro dos dados do MW do aluno, ou seja, o mesmo deve possuir:
+
+|Campo|Formato|Obrigatoriedade|Valor|
+|-----------|----------------------|--------|----------------|
+|Número da matrícula|00/00000000|Sim|-|
+|Senha do MW| String de 8 caracteres|Sim|-|
 
 RN07 – Adição de disciplinas
 
