@@ -1,0 +1,63 @@
+### Histórico de Versões
+
+| Versão| Data| Descrição| Ator|
+|-------|---------|-----------------------------------------|------------|
+|_0.1_|04/09|Identificação das regras de negócio|Tainara|
+|_0.2_|06/09|Associação das regras de negócio aos casos de uso|Tainara|
+|_0.3_|08/09|Identificação de demais regras de negócio|Gustavo|
+|_1.0_|12/09|Revisão do documento| Tainara|
+
+## 1. Introdução
+
+Este documento descreve as principais formas de funcionamento do GradPlanner. Estas regras poderão ser referenciadas em um ou mais casos de uso.  
+
+O público alvo deste artefato são: o cliente, a equipe de desenvolvimento e o(a) gerente de projeto.
+
+## 2. Definições das Regras de Negócio
+
+A tabela abaixo resume todas as regras de negócio do sistema.
+
+|Regra| Título|
+|--------|--------------------------------------------------|
+|RN01|
+
+
+### RN01 – Dados do cadastro do usuário
+
+A tabela abaixo apresenta as validações necessárias para o cadastro do aluno, ou seja, o mesmo deve possuir:
+
+|Campo|Formato|Obrigatoriedade|Valor|
+|-----------|----------------------|--------|----------------|
+|Nome Completo|String de até 200 caracteres|Sim|-|
+|Nome de usuário|String de até 20 caracteres|Sim|-|
+|E-mail|String de até 150 caracteres (exemplo@email.com)|Sim|-|
+|Confirmação de email|String de até 150 caracteres (deve ser igual ao e-mail)|Sim|-|
+|Senha|String de até 20 caracteres|Sim|-|
+|Confirmação de senha|String de até 20 caracteres (deve ser igual a senha)|Sim|-|
+|CPF|Número de até 11 dígitos|Sim|-|
+|Sexo|Caractere|Sim|Feminino/Masculino|-|
+|Data de nascimento|Data|Sim|-|
+|DDD principal|Número de 2 dígitos|Sim|-|
+|Telefone principal|Número de até 9 dígitos|Sim|-|
+|DDD secundário|Número de 2 dígitos|Não|-|
+|Telefone secundário|Número de até 9 dígitos|Não|-|
+
+
+RN07 – Adição de disciplinas
+
+O cliente não pode adicionar ao carrinho um item que esteja indisponível, ou seja, que a quantidade em estoque do mesmo esteja zerada.
+
+
+RN08 – Cálculo do IRA
+
+O IRA será calculado a partir da seguinte fórmula:
+
+
+
+Onde:
+k = Fator
+
+## REFERÊNCIAS
+
+SISTEMAS DE INFORMAÇÃO FA7. Template de Especificação de Regras de Negócio.Disponível em: < https://fa7-estagio2-20101.googlecode.com/files/fa7%20-%20template%20-%20Especificacao%20de%20regra%20de%20negocio.doc>. Último acesso em 28 de agosto de 2015. 
+
