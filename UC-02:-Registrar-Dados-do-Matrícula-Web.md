@@ -20,7 +20,7 @@
 
 Este caso de uso é iniciado quando um Aluno escolhe a opção registrar dados do matricula Web.
 
-1) O sistema apresenta as informações a serem preenchidas para a inclusão dos dados do MW [RN05](https://github.com/ComposiTeam/gradPlanner/wiki/Business-Rules#rn05---hist%C3%B3rico-de-cada-disciplina). 
+1) O sistema apresenta as informações a serem preenchidas para a inclusão dos dados do MW [ [RN05] ](https://github.com/ComposiTeam/gradPlanner/wiki/Business-Rules#rn05---hist%C3%B3rico-de-cada-disciplina). 
 
 2) O Aluno preenche as informações solicitadas.
 
@@ -28,10 +28,11 @@ Este caso de uso é iniciado quando um Aluno escolhe a opção registrar dados d
 
 3) O sistema confirma os dados preenchidos.
 
-    3.1 Fluxo de Exceção: Dados com informações inválidas [FE3.1];
-    3.2 Fluxo de de Exceção: E-mail já existente [FE3.2].
+    3.1 Fluxo de Exceção: Dados com informações inválidas  [FE3.1];
 
-4) O sistema apresenta uma mensagem de sucesso referente à inclusão [[RN07]](https://github.com/ComposiTeam/gradPlanner/wiki/Business-Rules#rn07---mensagem-de-sucesso).
+    3.2 Fluxo de de Exceção: E-mail já existente [FE3.2];
+
+4) O sistema apresenta uma mensagem de sucesso referente à inclusão [ [RN07] ](https://github.com/ComposiTeam/gradPlanner/wiki/Business-Rules#rn07---mensagem-de-sucesso).
 
 5) O caso de uso é encerrado.
 
