@@ -27,7 +27,7 @@
 
 2) O usuário opta por inserir manualmente;
 
-    2.1 Ponto de Extensão: [UC 02 : Recuperar Histórico do MW] (https://github.com/ComposiTeam/gradPlanner/wiki/UC-02-:-Recuperar-Hist%C3%B3rico-do-MW)
+* Ponto de Extensão: [UC 02 : Recuperar Histórico do MW](https://github.com/ComposiTeam/gradPlanner/wiki/UC-02-:-Recuperar-Hist%C3%B3rico-do-MW)
 
 3) O usuário informa quantos semestres possui completos;
 
@@ -66,8 +66,10 @@
 
 2) O sistema solicita que o usuário confirme o interesse em cancelar a operação [ [RN08] ](https://github.com/ComposiTeam/gradPlanner/wiki/Business-Rules#rn08---cancelar-opera%C3%A7%C3%A3o);
 
+3) O usuário confirma;
 
+4) O sistema redireciona-se para a página inicial;
+
+5) Este fluxo alternativo é encerrado.
 
 ## 4. Protótipo de Interface
-
-![oi](https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/UML_Use_Case_diagram.svg/2000px-UML_Use_Case_diagram.svg.png)
