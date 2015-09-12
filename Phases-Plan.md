@@ -42,19 +42,19 @@ Na fase de Construção este projeto estará focado em aplicar padrões GRASP e 
 |||Identificar o problema (Fishbone)|Felipe|
 |||Planejar gerenciamento do projeto|Todos|
 ||02|Elaborar questionário para os alunos|Gustavo e Tainara|
-|||Interpretar respostas recebidas||
-|||Identificar regras de negócio||
+|||Interpretar respostas recebidas|Tainara|
+|||Identificar regras de negócio|Tainara|
 |||Modelar os casos de uso|Gustavo|
-|||Identificar requisitos não-funcionais|Felipe|
+|||Identificar requisitos não-funcionais|Tainara|
 |Elaboração|03|Especificar casos de uso|Gustavo, Felipe e Tainara|
 |||Elaborar modelo de domínio|Tainara|
 |||Elaborar diagrama de classes|Gustavo|
 |||Elaborar digrama de interação||
 |||Elaborar diagrama de pacotes||
-||04|Modelar o banco de dados||
-|||Produzir protótipos||
-|||Preparar power-point||
+||04|Produzir protótipos|Felipe|
+|||Preparar power-point|Tainara|
 |||Implementar caso de uso UC-01||
+|||Refinar especificação de casos de uso|Felipe|
 
 ###4. Cronograma de Refinamentos
 
