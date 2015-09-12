@@ -1,6 +1,6 @@
 
 
-### 1. Introdução
+## 1. Introdução
 
 **Ator Principal:** Aluno
 
@@ -18,7 +18,7 @@
     2.2	O usuário ainda não possui histórico registrado;
 
 
-### 3. Fluxo de Execução
+## 3. Fluxo de Execução
 
 
 
@@ -61,6 +61,6 @@
 
 ### 3.2 Fluxos Alternativos
 
-### 4. Protótipo de Interface
+## 4. Protótipo de Interface
 
 ![oi](https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/UML_Use_Case_diagram.svg/2000px-UML_Use_Case_diagram.svg.png)
