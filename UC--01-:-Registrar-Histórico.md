@@ -42,7 +42,7 @@
 
 6) O usuário salva o histórico;
 
-    8.1 Fluxo Alternativo: O usuário cancela a operação.
+    6.1 Fluxo Alternativo: O usuário cancela a operação [FA6.1].
 
 
 4) O sistema apresenta uma mensagem de sucesso referente à inclusão do histórico [ [RN07] ](https://github.com/ComposiTeam/gradPlanner/wiki/Business-Rules#rn07---mensagem-de-sucesso).
@@ -60,7 +60,7 @@
 
 3) O sistema volta para o passo 4.
 
-#### FA8.1 - O usuário cancela a operação
+#### FA6.1 - O usuário cancela a operação
 
 1) O usuário cancela a operação;
 
