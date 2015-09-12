@@ -4,7 +4,7 @@
 
 **Ator Principal:** Aluno
 
-**Descrição:** Este caso de uso descreve os procedimentos para 
+**Descrição:** Este caso de uso descreve os procedimentos para o registro do histórico do aluno no sistema.
 
 ## 2. Pré-condições
 
@@ -21,18 +21,17 @@
 ## 3. Fluxo de Execução
 
 
-
 ### 3.1 Fluxo Básico
 
 1) O sistema apresenta duas opções para inserir o histórico;
 
 2) O usuário opta por inserir manualmente;
 
-    2.1 Fluxo Alternativo: Extrair do MW (FA2.1).
+    2.1 Ponto de Extensão: [UC 02 : Recuperar Histórico do MW] (https://github.com/ComposiTeam/gradPlanner/wiki/UC-02-:-Recuperar-Hist%C3%B3rico-do-MW)
 
 3) O usuário informa quantos semestres possui completos;
 
-4) O sistema apresenta seis possibilidades de inserção de disciplinas para cada semestre que o aluno informou no Passo 3 [ [RN0] ];
+4) O sistema apresenta seis possibilidades de inserção de disciplinas para cada semestre que o aluno informou no Passo 3 [ [RN06] ](https://github.com/ComposiTeam/gradPlanner/wiki/Business-Rules#rn06---hist%C3%B3rico-de-cada-disciplina);
 
 
     4.1 Fluxo Alternativo: O usuário registra disciplinas a mais [FA4.1]
@@ -46,13 +45,12 @@
     8.1 Fluxo Alternativo: O usuário cancela a operação.
 
 
-4) O sistema apresenta uma mensagem de sucesso referente à inclusão do histórico [RN07] .
+4) O sistema apresenta uma mensagem de sucesso referente à inclusão do histórico [ [RN07] ](https://github.com/ComposiTeam/gradPlanner/wiki/Business-Rules#rn07---mensagem-de-sucesso).
 
 5) O caso de uso é encerrado.
 
 ### 3.2 Fluxos Alternativos
 
-FA2.1 Extrair do MW
 
 #### FA4.1 - O usuário registra disciplinas a mais 
 
