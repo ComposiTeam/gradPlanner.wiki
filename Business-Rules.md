@@ -92,7 +92,12 @@ Em caso de operações realizadas com êxito, o sistema deve informar através d
 
 No caso de o usuário desejar cancelar uma operação em andamento, ele será questionado se deseja realmente fazê-lo com a seguinte mensagem: "Deseja cancelar a operação?". Ela será seguida das opções de "Sim" ou "Não".
 
+### RN09 - Mensagem de Erro
+
+Em caso de erro em alguma operação, o sistema deverá informar o tipo do erro precedido pela mensagem: "Erro".
+
 ## REFERÊNCIAS
 
 SISTEMAS DE INFORMAÇÃO FA7. Template de Especificação de Regras de Negócio.Disponível em: < https://fa7-estagio2-20101.googlecode.com/files/fa7%20-%20template%20-%20Especificacao%20de%20regra%20de%20negocio.doc>. Último acesso em 28 de agosto de 2015. 
+
 
