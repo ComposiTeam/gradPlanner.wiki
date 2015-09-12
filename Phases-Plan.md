@@ -1,6 +1,6 @@
 | Versão| Data| Descrição| Ator|
 |-------|---------|-----------------------------------------|------------|
-|_0.1_|18/08|Versão inicial do cronograma|Gustavo|
+|_0.1_|18/08|Versão inicial do cronograma|Tainara|
 |_0.2_|03/09|Pequenas correções| Tainara|
 |_1.0_|12/09|Revisão do documento| Tainara|
 ###1. Introdução
