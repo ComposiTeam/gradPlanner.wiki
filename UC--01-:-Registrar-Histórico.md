@@ -1,4 +1,10 @@
-
+| Versão| Data| Descrição| Ator|
+|-------|---------|-----------------------------------------|------------|
+|_0.1_|04/09|Identificação do fluxo básico|Gustavo|
+|_0.2_|06/09|Identificação das regras de negócio|Gustavo|
+|_0.3_|08/09|Identificação dos fluxos de exceção|Gustavo|
+|_0.4_|10/09|Pequenas correções| Tainara|
+|_1.0_|12/09|Revisão do documento| Tainara|
 
 ## 1. Introdução
 
