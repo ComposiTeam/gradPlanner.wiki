@@ -1,4 +1,8 @@
-
+| Versão| Data| Descrição| Ator|
+|-------|---------|-----------------------------------------|------------|
+|_0.1_|18/08|Versão inicial do cronograma|Gustavo|
+|_0.2_|03/09|Pequenas correções| Tainara|
+|_1.0_|12/09|Revisão do documento| Tainara|
 ###1. Introdução
 
 O documento Plano de Iteração descreve os detalhes das iterações do projeto GradPlanner. Neste documento estão abordadas as variáveis de tempo e escopo de atividades; são elas: tarefas, iterações, fases, artefatos, casos de uso, sprints e objetivos. É apresentado o cronograma utilizado para orientação e organização da equipe.
@@ -44,11 +48,13 @@ Na fase de Construção este projeto estará focado em aplicar padrões GRASP e 
 |||Identificar requisitos não-funcionais|Felipe|
 |Elaboração|03|Especificar casos de uso|Gustavo, Felipe e Tainara|
 |||Elaborar modelo de domínio|Tainara|
-|||Elaborar diagrama de classes||
+|||Elaborar diagrama de classes|Gustavo|
 |||Elaborar digrama de interação||
 |||Elaborar diagrama de pacotes||
 ||04|Modelar o banco de dados||
 |||Produzir protótipos||
+|||Preparar power-point||
+|||Implementar caso de uso UC-01||
 
 ###4. Cronograma de Refinamentos
 
@@ -66,15 +72,13 @@ Na fase de Construção este projeto estará focado em aplicar padrões GRASP e 
 
 ### 4. BurnDown
 
+Será demonstrado, em iterações futuras, o gráfico de BurnDown dos casos de uso do sistema distribuído em iterações.
+
 ### 5. BurnUp
 
-###6. Histórico de Revisões
-
-| Versão | Iteração | Autor | Descrição da Revisão |
-|-------|---------|------------|-------------------|
-| 0.1 | 01 | Tainara | Estrutura do documento |
+Será demonstrado, em iterações futuras, o gráfico de BurnUp dos casos de uso do sistema distribuído em iterações.
 
 
-###7.  Referências
+###6.  Referências
 
 DOS SANTOS, Franciele Silva et. al. Plano de Iteração 2 do EOSystem v1.0, 2004. Disponível em: <www.cin.ufpe.br/~ibs2/arquivosTemporarios/PlanoIteraçao2.doc> Último acesso em 21 de agosto de 2015.
