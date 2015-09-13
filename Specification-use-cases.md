@@ -9,6 +9,16 @@ Ator: Aluno
 * [UC 04 : Sugerir Grade Horária](https://github.com/ComposiTeam/gradPlanner/wiki/UC-04-:-Sugerir-Grade-Hor%C3%A1ria)
 * [UC 05 : Escolher Disciplinas do Semestre](https://github.com/ComposiTeam/gradPlanner/wiki/UC-05-:-Escolher-Disciplinas-do-Semestre)
 
+
+### Categoria: Feedbacks
+
+Ator: Professor
+[UC 01: Incluir feedback de professor](https://github.com/ComposiTeam/gradPlanner/wiki/Incluir-feedback-de-Professor)
+[UC 02: Alterar feedback de professor](https://github.com/ComposiTeam/gradPlanner/wiki/Alterar-Feedback-de-Professor)
+[UC 03: Alterar feedback de professor](https://github.com/ComposiTeam/gradPlanner/wiki/Excluir-Feedback-de-Professor)
+
+Ator: Aluno
+[UC 04: Compartilhar experiências de disciplina](https://github.com/ComposiTeam/gradPlanner/wiki/Compartilhar-experi%C3%AAncias-de-disciplina)
 ### Categoria: Comunicação
 
 
