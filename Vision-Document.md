@@ -76,7 +76,7 @@ A tabela abaixo apresenta os possíveis usuários da solução, uma breve descri
 ![](https://github.com/ComposiTeam/Imagens/blob/master/Visao/matriz_requisitos_2.png)
 ![](https://github.com/ComposiTeam/Imagens/blob/master/Visao/matriz_requisitos_3.png)
 
-# 4.0 Visão Geral do Produto
+# 4 Visão Geral do Produto
 
 ## 4.1 Perpectiva do Produto
 
