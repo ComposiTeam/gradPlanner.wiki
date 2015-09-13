@@ -72,4 +72,5 @@ A tabela abaixo apresenta os possíveis usuários da solução, uma breve descri
 
 ## 3.3 Principais necessidades dos Usuários ou dos Envolvidos
 
-![Matriz de Requisitos e Rastreabilidade](http://i58.tinypic.com/2jch7r8.jpg)
+![](http://i61.tinypic.com/secffq.png)
+![](http://i61.tinypic.com/2lo1weq.png)
