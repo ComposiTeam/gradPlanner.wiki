@@ -35,3 +35,4 @@ Ator: Sistema
 * [UC 02: Registrar Dados do MW](https://github.com/ComposiTeam/gradPlanner/wiki/UC-02:-Registrar-Dados-do-Matr%C3%ADcula-Web)
 * [UC 03: Retirar Dados do MW](https://github.com/ComposiTeam/gradPlanner/wiki/UC-03:-Retirar-Dados-do-MW)
 * [UC 04: Obter Conquistas](https://github.com/ComposiTeam/gradPlanner/wiki/%5BUC-04%5D:-Obter-Conquistas)
+* [UC 05: Visualizar disciplina](https://github.com/ComposiTeam/gradPlanner/wiki/Visualizar-disciplina)
