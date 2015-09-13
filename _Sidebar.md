@@ -22,8 +22,6 @@
 
 [Supplementary Specifications](Supplementary-Specifications)
 
-[Vision Document](Vision Document)
-
 [Main Involved Requests](Main Involved Requests)
 
 [Project Model](Project Model)
