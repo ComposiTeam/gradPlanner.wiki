@@ -1,0 +1,24 @@
+# 1. Introdução
+
+## 1.1 Finalidade
+
+Este documento apresenta uma descrição dos principais usuários do sistema, casos de uso e como ambos se interagem.
+
+## 1.2 Definições, Acrônimos e Abreviações
+
+Vide documento [Glossário](https://github.com/ComposiTeam/gradPlanner/wiki/Glossary)
+
+# 2. Usuários do sistema
+
+## 2.1 Atores
+
+Um ator pode ser a representação e uma pessoa, organização, programa de computador, hardware ou software, que possua um comportamento e esteja interagindo com o sistema (Cockburn, 2001. Página 53).
+
+Os principais atores do GradPlanner estão representados na tabela a seguir:
+
+|Nome| Descrição |
+|:---:|:--------:|
+|Aluno de Graduação Veterano|O aluno veterano é o principal usuário do sistema, dado que o processo de matrícula é voltado à ele.|
+|Aluno de Graduação Calouro|O aluno calouro usufrui de funcionalidades do sistema voltadas ao planejamento do semestre, visto que calouros não podem mexer na grade horária sem o auxílio de um coordenador.|
+|Aluno de Graduação| O aluno de Graduação é uma generalização do Aluno Calouro e do Aluno Veterano, trazendo nesse ator as funcionalidades em comum dentre eles.|
+|Professor de Graduação|Os professores podem estar fornecendo uma descrição detalhada da abordagem de uma disciplina.|
