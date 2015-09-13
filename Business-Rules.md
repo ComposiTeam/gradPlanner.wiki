@@ -55,8 +55,7 @@ A tabela abaixo apresenta as validações necessárias para o cadastro dos dados
 
 ### RN03 – Adição de disciplinas
 
-O cliente não pode adicionar ao carrinho um item que esteja indisponível, ou seja, que a quantidade em estoque do mesmo esteja zerada.
-
+O estudante não pode adicionar uma disciplina que esteja indisponível, ou seja, o código da disciplina e o nome não estejam devidamente cadastrados na base de dados do MatriculaWeb.
 
 ### RN04 – Cálculo do IRA
 
