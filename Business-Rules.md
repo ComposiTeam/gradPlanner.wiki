@@ -64,6 +64,14 @@ O IRA será calculado a partir da seguinte fórmula:
 
 ![](https://github.com/ComposiTeam/Imagens/blob/master/Outros/FormulaIRA.png)
 
+Onde:
+DTb = número de disciplinas obrigatórias trancadas
+DTp = número de disciplinas optativas trancadas
+DC = número de disciplinas matriculadas (incluindo as trancadas)
+Pi = peso da menção (SS=5, MS=4, MM=3, MI=2, II=1, SR=0)
+Pei = período em que uma dada disciplina foi cursada, obedecendo à seguinte limitação: min { 6, período }
+CRi = número de créditos de uma dada disciplina
+
 ### RN05 - Dados do MW solicitados
 
 |Campo|Formato|Obrigatoriedade|Valor|
