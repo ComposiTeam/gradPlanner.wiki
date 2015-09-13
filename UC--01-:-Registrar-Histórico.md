@@ -86,3 +86,10 @@
 
 ### 4.2 Protótipo Ponto de Extensão
 ![](https://github.com/ComposiTeam/Imagens/blob/master/UseCase_Specifications/recuperar_historico.png)
+
+### 4.3 Protótipo Adicionar mais disciplina
+![](https://github.com/ComposiTeam/Imagens/blob/master/UseCase_Specifications/inserir_manualmente_mais_disciplinas.png)
+
+### 4.4 Protótipo Cancelar Operação
+![](https://github.com/ComposiTeam/Imagens/blob/master/UseCase_Specifications/cancelar_operacao.png)
+
