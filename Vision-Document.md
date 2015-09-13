@@ -72,5 +72,6 @@ A tabela abaixo apresenta os possíveis usuários da solução, uma breve descri
 
 ## 3.3 Principais necessidades dos Usuários ou dos Envolvidos
 
-![](http://i61.tinypic.com/secffq.png)
-![](http://i61.tinypic.com/2lo1weq.png)
+![](https://github.com/ComposiTeam/Imagens/blob/master/Visao/matriz_requisitos_1.png)
+![](https://github.com/ComposiTeam/Imagens/blob/master/Visao/matriz_requisitos_2.png)
+![](https://github.com/ComposiTeam/Imagens/blob/master/Visao/matriz_requisitos_3.png)
