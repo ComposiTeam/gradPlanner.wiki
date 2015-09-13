@@ -26,7 +26,7 @@ O caso de uso se inicia quando o estudante seleciona que deseja iniciar o Gerenc
 ### 3.2 Fluxos Alternativos
 
 ### [FA01] - O aluno deseja adicionar mais uma disciplina à lista.
-1. O aluno seleciona adicionar mais uma disciplina
+1. O aluno seleciona a opção de adicionar mais uma disciplina.
 2. O sistema dispõe mais uma linha com um dropdown para que seja adicionada mais uma disciplina.
 3. O sistema volta para o passo 4 do fluxo básico.
 
