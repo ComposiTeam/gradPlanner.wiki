@@ -23,7 +23,7 @@ Atualmente o serviço de matrícula da Universidade de Brasília se dá por meio
 
 ## 1.1 Escopo
 
-O escopo está centrado na resolução de problemas de planejamento dos estudantes durante o semestre. 
+O escopo do GradPlanner está centrado na resolução de problemas de planejamento dos estudantes durante o semestre. 
 As funcionalidades do produto serão voltadas à melhoria do rendimento acadêmico dos alunos, que a partir da concepção do produto GradPlanner, poderão usufruir de funcionalidades que dão suporte em planejamento e compartilhamento de experiências.
 
 ## 1.2 Definições, Acrônimos e Abreviações
