@@ -1,0 +1,1 @@
+Este caso de uso será especificado em iterações futuras
