@@ -20,7 +20,7 @@ O caso de uso se inicia quando o estudante seleciona que deseja iniciar o planej
 
 1. O aluno seleciona a opção de Gerenciar Atividades
 2. O sistema retorna uma tela de adicionar as disciplinas que o aluno está cursando
-3. O aluno preenche os campos com as informações de cada disciplina que ele está cursando e pressiona Definir Disciplinas. [FE01]
+3. O aluno preenche os campos com as informações de cada disciplina que ele está cursando e pressiona Definir Disciplinas. [FE01] [[RN03]](https://github.com/ComposiTeam/gradPlanner/wiki/Business-Rules#rn03--adi%C3%A7%C3%A3o-de-disciplinas)
 4. O sistema retorna uma mensagem de sucesso da operação para o aluno.
 
 ### 3.2 Fluxos Alternativos
