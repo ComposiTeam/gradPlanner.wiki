@@ -84,5 +84,5 @@
 ### 4.1 Protótipo Fluxo Básico
 ![](https://github.com/ComposiTeam/Imagens/blob/master/UseCase_Specifications/inserir_manualmente.png)
 
-### 4.2 Protótipo Fluxo Alternativo
+### 4.2 Protótipo Ponto de Extensão
 ![](https://github.com/ComposiTeam/Imagens/blob/master/UseCase_Specifications/recuperar_historico.png)
