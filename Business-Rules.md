@@ -44,7 +44,7 @@ A tabela abaixo apresenta as validações necessárias para o cadastro do aluno,
 |Telefone secundário|Número de até 9 dígitos|Não|-|
 |Curso de Graduação|String de até 20 dígitos|Sim|Engenharia de Software, Engenharia Eletrônica, Engenharia Aeroespacial, Engenharia Automotiva, Engenharia de Energia|
 
-### RN02 -
+### RN02 - Dados do usuário do MW
 
 A tabela abaixo apresenta as validações necessárias para o cadastro dos dados do MW do aluno, ou seja, o mesmo deve possuir:
 
@@ -61,8 +61,8 @@ O cliente não pode adicionar ao carrinho um item que esteja indisponível, ou s
 ### RN04 – Cálculo do IRA
 
 O IRA será calculado a partir da seguinte fórmula:
-Onde:
-k = Fator
+
+![](https://github.com/ComposiTeam/Imagens/blob/master/Outros/FormulaIRA.png)
 
 ### RN05 - Dados do MW solicitados
 
@@ -74,14 +74,14 @@ k = Fator
 
 ### RN06 - Histórico de cada disciplina
 
-Cada grupo de disciplinas de um semestre é separado por algum agrupador. Os seguintes campos são disponibilizados quanto a cada disciplina:
+Cada grupo de disciplinas de um semestre é separado por algum agrupador. Os seguintes campos são disponibilizados quanto a _cada _disciplina:
 
 |Campo|Formato|Obrigatoriedade|Valor|
 |-----------|----------------------|--------|----------------|
 |*Nome*|String de até 20 caracteres|Sim|-|
 |*Número de créditos*|Número com até dois dígitos|Sim|1,2,4,6,8,10,14 ou outros valores que possam ser inseridos pelo usuário|
 |*Tipo*|String de até 20 caracteres|Sim|ML, OBG, OPT|
-|* Menção final.*|Sigla com 2 caracteres|Sim| SR, II, MI, MM, MS, SS|
+|*Menção final.*|Sigla com 2 caracteres|Sim| SR, II, MI, MM, MS, SS|
 
 
 ### RN07 - Mensagem de sucesso
@@ -99,5 +99,4 @@ Em caso de erro em alguma operação, o sistema deverá informar o tipo do erro 
 ## REFERÊNCIAS
 
 SISTEMAS DE INFORMAÇÃO FA7. Template de Especificação de Regras de Negócio.Disponível em: < https://fa7-estagio2-20101.googlecode.com/files/fa7%20-%20template%20-%20Especificacao%20de%20regra%20de%20negocio.doc>. Último acesso em 28 de agosto de 2015. 
-
 
