@@ -9,7 +9,7 @@ Histórico da Revisão
 | 31/08/2015| 1.0| Criação do Documento| Felipe Sampaio|
 | 31/08/2015| 1.1| Escrita da introdução, Análise do Problema| Felipe Sampaio|
 | 04/09/2015| 1.2| Descrição dos Envolvidos, Usuários e Matriz de Rastreabilidade dos Requisitos| Felipe Sampaio|
-
+| 05/09/2015| 1.3| Visão geral do produto| Felipe Sampaio|
 
 ***
 
@@ -75,3 +75,18 @@ A tabela abaixo apresenta os possíveis usuários da solução, uma breve descri
 ![](https://github.com/ComposiTeam/Imagens/blob/master/Visao/matriz_requisitos_1.png)
 ![](https://github.com/ComposiTeam/Imagens/blob/master/Visao/matriz_requisitos_2.png)
 ![](https://github.com/ComposiTeam/Imagens/blob/master/Visao/matriz_requisitos_3.png)
+
+# 4.0 Visão Geral do Produto
+
+## 4.1 Perpectiva do Produto
+
+O GradPlanner tem as características fundamentais de uma rede social entre estudantes de graduação, com ferramentas que prestam auxílio em gestão, planejamento e rendimento acadêmico.
+
+## 4.2 Resumo dos Recursos
+
+| Recurso | Benefício para o cliente |
+|:-------:|:------------------------:|
+|Apresentar de forma real a dificuldade de determinada disciplina e feedbacks de alunos veteranos e professores| O estudante possuiŕa uma real visão da dificuldade e qual o esforço necessário para determinada disciplina.|
+|Calculadora ágil de cálculo do IRA| Projeções de melhoria de rendimento acadêmico poderão ser realizadas mais facilmente.|
+|Gerar grade horária | Grades horárias otimizadas em aproveitamento de tempo serão geradas.|
+|Enviar mensagem para todas as plataformas de comunicação| A comunicação em trabalhos em grupos será facilitada.|
