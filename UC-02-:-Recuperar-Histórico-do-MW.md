@@ -48,3 +48,5 @@ Nenhum fluxo alternativo é possível neste caso de uso.
 * As informações do histórico do aluno estarão disponíveis para utilização na [simulação do IRA](https://github.com/ComposiTeam/gradPlanner/wiki/UC-03-:-Simular-IRA)
 
 ### 5. Protótipo de Interface
+
+![](https://github.com/ComposiTeam/Imagens/blob/master/UseCase_Specifications/registrar_histórico.png)
