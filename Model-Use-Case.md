@@ -28,3 +28,4 @@ Os principais atores do GradPlanner estão representados na tabela a seguir:
 Encontra-se na figura abaixo a modelagem dos casos de uso e a interação dos atores com eles de todo o sistema.
 
 ![Use Case Model All Actors and Use Cases](https://github.com/ComposiTeam/Imagens/blob/master/UseCaseModel/big_use_case_model.png)
+
