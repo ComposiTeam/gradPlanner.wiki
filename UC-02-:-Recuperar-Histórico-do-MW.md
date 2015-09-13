@@ -50,4 +50,4 @@ Nenhum fluxo alternativo é possível neste caso de uso.
 ### 5. Protótipo de Interface
 
 ### 5.2 Protótipo Fluxo Básico
-![](https://github.com/ComposiTeam/Imagens/blob/master/UseCase_Specifications/recuperar_histórico.png)
+![](https://github.com/ComposiTeam/Imagens/blob/master/UseCase_Specifications/recuperar_historico.png)
