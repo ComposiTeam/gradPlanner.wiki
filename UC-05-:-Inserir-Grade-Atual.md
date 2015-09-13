@@ -20,7 +20,7 @@ O caso de uso se inicia quando o estudante seleciona que deseja iniciar o Gerenc
 
 1. O aluno seleciona a opção de Gerenciar Atividades
 2. O sistema retorna uma tela de adicionar as disciplinas que o aluno está cursando com uma lista de 6 linhas, onde cada linha representa uma disciplina a ser adicionada.
-3. O aluno seleciona através de dropdowns em cada linha, as disciplinas que deseja adicionar como cursando e clica em Definir Disciplinas. [FA01]
+3. O aluno seleciona através de dropdowns em cada linha, as disciplinas que deseja adicionar como cursando e clica em Definir Disciplinas. [FA01](https://github.com/ComposiTeam/gradPlanner/wiki/UC-05-:-Inserir-Grade-Atual#fa01---o-aluno-deseja-adicionar-mais-uma-disciplina-%C3%A0-lista)
 4. O sistema retorna uma mensagem de sucesso da operação para o aluno e apresenta a grade horária para ele.
 
 ### 3.2 Fluxos Alternativos
