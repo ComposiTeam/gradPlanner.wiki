@@ -5,7 +5,7 @@
 |_0.3_|08/09|Identificação dos fluxos de exceção|Gustavo|
 |_0.4_|10/09|Pequenas correções| Tainara|
 |_1.0_|12/09|Revisão do documento| Tainara|
-|_2.0|13/09|Protótipo de Interface| Felipe|
+|_2.0_|13/09|Protótipo de Interface| Felipe|
 
 ## 1. Introdução
 
