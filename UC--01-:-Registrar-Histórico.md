@@ -82,4 +82,4 @@
 ## 4. Protótipo de Interface
 
 ### 4.1 Protótipo Fluxo Básico
-![Fluxo básico](https://github.com/ComposiTeam/Imagens/blob/master/UseCase_Specifications/UC01-Inserir%20Manualmente)
+![Fluxo Básico](https://github.com/ComposiTeam/Imagens/blob/master/UseCase_Specifications/inserir_manualmente.png)
