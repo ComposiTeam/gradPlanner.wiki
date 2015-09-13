@@ -22,3 +22,9 @@ Os principais atores do GradPlanner estão representados na tabela a seguir:
 |Aluno de Graduação Calouro|O aluno calouro usufrui de funcionalidades do sistema voltadas ao planejamento do semestre, visto que calouros não podem mexer na grade horária sem o auxílio de um coordenador.|
 |Aluno de Graduação| O aluno de Graduação é uma generalização do Aluno Calouro e do Aluno Veterano, trazendo nesse ator as funcionalidades em comum dentre eles.|
 |Professor de Graduação|Os professores podem estar fornecendo uma descrição detalhada da abordagem de uma disciplina.|
+
+# 3 Modelo de Casos de Uso
+
+Encontra-se na figura abaixo a modelagem dos casos de uso e a interação dos atores com eles de todo o sistema.
+
+![Use Case Model All Actors and Use Cases](https://github.com/ComposiTeam/Imagens/blob/master/UseCaseModel/big_use_case_model.png)
