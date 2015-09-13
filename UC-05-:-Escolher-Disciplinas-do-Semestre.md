@@ -14,18 +14,20 @@
      2.1 O usuário está logado
 
 ### 3. Fluxo de Execução
+O caso de uso se inicia quando o estudante seleciona que deseja iniciar o planejamento de atividades.
 
 ### 3.1 Fluxo Básico
 
 1. O aluno seleciona a opção de Gerenciar Atividades
 2. O sistema retorna uma tela de adicionar as disciplinas que o aluno está cursando
-3. O aluno preenche os campos com as informações de cada disciplina que ele está cursando e pressiona Definir Disciplinas.
+3. O aluno preenche os campos com as informações de cada disciplina que ele está cursando e pressiona Definir Disciplinas. [FE01]
 4. O sistema retorna uma mensagem de sucesso da operação para o aluno.
 
 ### 3.2 Fluxos Alternativos
 
 ### 3.3 Fluxos de Exceção
 
+[FE01]
 1. O aluno seleciona a opção de Gerenciar Atividades
 2. O sistema retorna uma tela de adicionar as disciplinas que o aluno está cursando.
 3. O aluno preenche os campos com informação de disciplina repetida.
