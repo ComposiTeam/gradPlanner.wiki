@@ -27,7 +27,8 @@ O caso de uso se inicia quando o estudante seleciona que deseja iniciar o planej
 
 ### 3.3 Fluxos de Exceção
 
-[FE01]
+### [FE01] - O estudante tenta adicionar uma disciplina repetida.
+
 1. O aluno seleciona a opção de Gerenciar Atividades
 2. O sistema retorna uma tela de adicionar as disciplinas que o aluno está cursando.
 3. O aluno preenche os campos com informação de disciplina repetida.
