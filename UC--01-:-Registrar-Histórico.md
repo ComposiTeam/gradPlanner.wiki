@@ -79,3 +79,6 @@
 5) Este fluxo alternativo é encerrado.
 
 ## 4. Protótipo de Interface
+
+### 4.1 Protótipo Fluxo Básico
+![Fluxo básico](https://github.com/ComposiTeam/Imagens/blob/master/UseCase_Specifications/UC01-Inserir%20Manualmente)
