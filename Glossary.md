@@ -172,9 +172,14 @@ UNIVERSIDADE DE BRASÍLIA. Guia do Calouro. Disponível em: <http://www.unb.br/a
 
 #### A
 
-
+| Termo| Descrição |Sigla|
+|:-----------:|:---------------------------------------------------------------------------------------------------:|--------|
+|Artefato|Artefato é o produto de uma ou mais atividades dentro do contexto do desenvolvimento de um software ou sistema. Assim, a cada iteração no RUP haverá um documento ou ideia inicial que servirá de fonte de informação e / ou discussão que levará ao surgimento de novo documento ou nova versão do documento fonte utilizado.||
+|Agile Unified Process (Processo Unificado Ágil))|Uma versão simplificada do [Rational Unified Process](Glossary#r). Descreve uma simples e amigável abordagem para desenvolvimento de aplicações de software utilizando de técnicas ágeis e conceitos que ainda permanecem verdadeiros do [Rational Unified Process](Glossary#r). Descontinuado em 2006.|AUP ou PUA|
 ***
-
+| Termo| Descrição |Sigla|
+|:-----------:|:---------------------------------------------------------------------------------------------------:|--------|
+|Banco de Dados ou Base de Dados|Banco de Dados ou base de dados é uma coleção de dados logicamente coerente que possui um significado implícito cuja interpretação e dada por uma determinada aplicação. Representa abstratamente uma parte do mundo real, conhecida como Mini-Mundo que é de interesse de uma determinada aplicação.|BD ou DB|
 
 #### B
 
@@ -183,7 +188,9 @@ UNIVERSIDADE DE BRASÍLIA. Guia do Calouro. Disponível em: <http://www.unb.br/a
 
 ####C
 
-
+| Termo| Descrição |Sigla|
+|:-----------:|:---------------------------------------------------------------------------------------------------:|--------|
+|Caso de Uso (Use Case)|É um tipo de classificador representando uma unidade funcional coerente provida pelo sistema, subsistema, ou classe manifestada por sequências de mensagens intercambiáveis entre os sistemas e um ou mais atores. Casos de uso são narrativas em texto, descrevendo a unidade funcional, e são amplamente utilizados para descobrir e registrar requisitos de sistemas. Os diagramas de Casos de Uso são representações dos Casos de Uso e podem ser representados por uma elipse contendo, internamente, o nome do caso de uso.|UC|
 ***
 
 
@@ -201,17 +208,20 @@ UNIVERSIDADE DE BRASÍLIA. Guia do Calouro. Disponível em: <http://www.unb.br/a
 ***
 
 ####F
-
+| Termo| Descrição |Sigla|
+|:-----------:|:---------------------------------------------------------------------------------------------------:|--------|
+|Framework|Framework é um conjunto de classes que colaboram para realizar uma responsabilidade para um domínio de um subsistema da aplicação.||
 ***
 
 
 ####G
 
-
 ***
 
 ####H
-
+| Termo| Descrição |Sigla|
+|:-----------:|:---------------------------------------------------------------------------------------------------:|--------|
+|HyperText Markup Language (Linguagem de Marcação de Hipertexto)|Linguagem de marcação utilizada para produzir páginas na Web. Documentos HTML podem ser interpretados por navegadores. Essa tecnologia é fruto da junção entre os padrões HyTime e SGML.|HTML|
 
 ***
 
@@ -252,7 +262,9 @@ UNIVERSIDADE DE BRASÍLIA. Guia do Calouro. Disponível em: <http://www.unb.br/a
 ***
 
 ####R
-
+| Termo| Descrição |Sigla|
+|:-----------:|:---------------------------------------------------------------------------------------------------:|--------|
+|Rational Unified Process (Processo Unificado Rational)|Processo proprietário de engenharia de _software_ criado pela Rational Software Corporation, adquirida pela IBM, ganhando um novo nome IRUP que agora é uma abreviação de IBM Rational Unified Process e tornando-se uma vertente na área de _software_, fornecendo técnicas a serem seguidas pelos membros da equipe de desenvolvimento de _software_ com o objetivo de aumentar a sua produtividade no processo de desenvolvimento.|RUP|
 ***
 
 ####S
