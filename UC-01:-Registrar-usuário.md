@@ -25,9 +25,12 @@ Não há pré-condicões para utilizar esse caso de uso.
 
 5) O sistema confirma os dados preenchidos. 
 
+
   5.1 Fluxo de Exceção: Dados com informações inválidas  [FE5.1];
 
+
   5.2 Fluxo de de Exceção: E-mail já existente [FE5.2]; 
+
 
 6) O caso de uso é encerrado.
 
