@@ -1,0 +1,1 @@
+![Diagram Class](https://github.com/ComposiTeam/Imagens/blob/master/ClassDiagram/diagramaClasse.png)
