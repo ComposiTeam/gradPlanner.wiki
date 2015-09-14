@@ -23,7 +23,10 @@ Não há pré-condicões para utilizar esse caso de uso.
 
 4) O Aluno escolhe preencher dados complementares. [ [FA01] ] (https://github.com/ComposiTeam/gradPlanner/wiki/UC-01:-Registrar-usu%C3%A1rio#fa01-cadastrar-dados-complementares)
 
-5) O sistema confirma os dados preenchidos. [ [FE01] ](https://github.com/ComposiTeam/gradPlanner/wiki/UC-01:-Registrar-usu%C3%A1rio#fe01-dados-com-informa%C3%A7%C3%B5es-inv%C3%A1lidas) [ [FE02] ](https://github.com/ComposiTeam/gradPlanner/wiki/UC-01:-Registrar-usu%C3%A1rio#fe02-valida%C3%A7%C3%A3o-cadastrar-email-j%C3%A1-existente)  
+5) O sistema confirma os dados preenchidos. 
+  5.1 Fluxo de Exceção: Dados com informações inválidas  [FE5.1];
+
+  5.2 Fluxo de de Exceção: E-mail já existente [FE5.2]; 
 
 6) O caso de uso é encerrado.
 
@@ -31,8 +34,10 @@ Não há pré-condicões para utilizar esse caso de uso.
 
 
 ### 3.2 Fluxos de Exceção
-#### FE Dados com informações inválidas 
-1) No passo 3.1.5 o sistema verifica se uma ou mais informações estão de acordo com os critérios de formato e/ou obrigatoriedade e exibe uma mensagem ao Aluno com o(s) campo(s) que foi/foram informado(s) incorretamente. O sistema retorna ao passo 2.1.1.
+#### FE5.1 - Dados com informações inválidas 
 
-#### [FE02] Validação cadastrar email já existente
-1) No passo 2.1.5. O sistema verifica se já existe um email cadastrado e informa uma mensagem de erro ao Oficial Superior. O sistema retorna ao passo 2.1.1.
+No passo 3.1.5 o sistema verifica se uma ou mais informações estão de acordo com os critérios de formato e/ou obrigatoriedade e exibe uma mensagem ao Aluno com o(s) campo(s) que foi/foram informado(s) incorretamente. O sistema retorna ao passo 2.1.1.
+
+#### FE5.2 - Validação cadastrar email já existente
+ 
+No passo 2.1.5. O sistema verifica se já existe um email cadastrado e informa uma mensagem de erro ao Oficial Superior. O sistema retorna ao passo 2.1.1.
