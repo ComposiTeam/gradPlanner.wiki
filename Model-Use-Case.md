@@ -55,23 +55,31 @@ Ator: Professor
 |:---------:|:---------------:|
 |[UC 01: Incluir feedback de professor](https://github.com/ComposiTeam/gradPlanner/wiki/Incluir-feedback-de-Professor) | Professor escreve um feedback sobre determinada disciplina.|
 | [UC 02: Alterar feedback de professor](https://github.com/ComposiTeam/gradPlanner/wiki/Alterar-Feedback-de-Professor)| Professor altera um feedback escrito por ele sobre uma disciplina.|
-|[UC 03: Excluir feedback de professor](https://github.com/ComposiTeam/gradPlanner/wiki/Excluir-Feedback-de-Professor)| Professor exlui feedbeck escrito por ele sobre uma disciplina.|
+|[UC 03: Excluir feedback de professor](https://github.com/ComposiTeam/gradPlanner/wiki/Excluir-Feedback-de-Professor)| Professor exlui feedback escrito por ele sobre uma disciplina.|
 
 Ator: Aluno
 
-[UC 04: Compartilhar experiências de disciplina](https://github.com/ComposiTeam/gradPlanner/wiki/Compartilhar-experi%C3%AAncias-de-disciplina)
+
+|Caso de Uso| Breve Descrição |
+|:---------:|:---------------:|
+|[UC 04: Compartilhar experiências de disciplina](https://github.com/ComposiTeam/gradPlanner/wiki/Compartilhar-experi%C3%AAncias-de-disciplina)| Alunos veteranos compartilham opiniões sobre determinada disciplina.|
 
 ### Categoria: Comunicação
 
 
 Ator: Aluno
-[UC 01 : Enviar Mensagem](https://github.com/ComposiTeam/gradPlanner/wiki/UC-01-:-Enviar-Mensagem)
+
+|Caso de Uso| Breve Descrição |
+|:---------:|:---------------:|
+|[UC 01 : Enviar Mensagem](https://github.com/ComposiTeam/gradPlanner/wiki/UC-01-:-Enviar-Mensagem)| Uma mensagem é enviada para diversas plataformas de comunicação cadastradas de um mesmo estudante, facilitando a comunicação nos trabalhos em grupo.|
 
 ### Categoria: Básico
 
 Ator: Sistema
-[UC 01: Cadastrar usuário](https://github.com/ComposiTeam/gradPlanner/wiki/UC-01:-Registrar-usu%C3%A1rio)
-[UC 02: Registrar Dados do MW](https://github.com/ComposiTeam/gradPlanner/wiki/UC-02:-Registrar-Dados-do-Matr%C3%ADcula-Web)
-[UC 03: Retirar Dados do MW](https://github.com/ComposiTeam/gradPlanner/wiki/UC-03:-Retirar-Dados-do-MW)
-[UC 04: Obter Conquistas](https://github.com/ComposiTeam/gradPlanner/wiki/%5BUC-04%5D:-Obter-Conquistas)
-[UC 05: Visualizar disciplina](https://github.com/ComposiTeam/gradPlanner/wiki/Visualizar-disciplina)
+|Caso de Uso| Breve Descrição |
+|:---------:|:---------------:|
+|[UC 01: Cadastrar usuário](https://github.com/ComposiTeam/gradPlanner/wiki/UC-01:-Registrar-usu%C3%A1rio)| |
+|[UC 02: Registrar Dados do MW](https://github.com/ComposiTeam/gradPlanner/wiki/UC-02:-Registrar-Dados-do-Matr%C3%ADcula-Web)| |
+|[UC 03: Retirar Dados do MW](https://github.com/ComposiTeam/gradPlanner/wiki/UC-03:-Retirar-Dados-do-MW)| |
+|[UC 04: Obter Conquistas](https://github.com/ComposiTeam/gradPlanner/wiki/%5BUC-04%5D:-Obter-Conquistas)| |
+|[UC 05: Visualizar disciplina](https://github.com/ComposiTeam/gradPlanner/wiki/Visualizar-disciplina)| |
