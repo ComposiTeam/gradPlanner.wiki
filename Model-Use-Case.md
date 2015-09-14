@@ -53,10 +53,9 @@ Ator: Professor
 
 |Caso de Uso| Breve Descrição |
 |:---------:|:---------------:|
-|[UC 01: Incluir feedback de professor](https://github.com/ComposiTeam/gradPlanner/wiki/Incluir-feedback-de-Professor) | |
-| [UC 02: Alterar feedback de professor](https://github.com/ComposiTeam/gradPlanner/wiki/Alterar-Feedback-de-Professor)| |
-[UC 02: Alterar feedback de professor](https://github.com/ComposiTeam/gradPlanner/wiki/Alterar-Feedback-de-Professor)
-[UC 03: Alterar feedback de professor](https://github.com/ComposiTeam/gradPlanner/wiki/Excluir-Feedback-de-Professor)
+|[UC 01: Incluir feedback de professor](https://github.com/ComposiTeam/gradPlanner/wiki/Incluir-feedback-de-Professor) | Professor escreve um feedback sobre determinada disciplina.|
+| [UC 02: Alterar feedback de professor](https://github.com/ComposiTeam/gradPlanner/wiki/Alterar-Feedback-de-Professor)| Professor altera um feedback escrito por ele sobre uma disciplina.|
+|[UC 03: Excluir feedback de professor](https://github.com/ComposiTeam/gradPlanner/wiki/Excluir-Feedback-de-Professor)| Professor exlui feedbeck escrito por ele sobre uma disciplina.|
 
 Ator: Aluno
 
