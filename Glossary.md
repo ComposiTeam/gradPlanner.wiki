@@ -175,7 +175,7 @@ UNIVERSIDADE DE BRASÍLIA. Guia do Calouro. Disponível em: <http://www.unb.br/a
 | Termo| Descrição |Sigla|
 |:-----------:|:---------------------------------------------------------------------------------------------------:|--------|
 |Artefato|Artefato é o produto de uma ou mais atividades dentro do contexto do desenvolvimento de um software ou sistema. Assim, a cada iteração no RUP haverá um documento ou ideia inicial que servirá de fonte de informação e / ou discussão que levará ao surgimento de novo documento ou nova versão do documento fonte utilizado.||
-|Agile Unified Process (Processo Unificado Ágil))|Uma versão simplificada do [Rational Unified Process](Glossary#r). Descreve uma simples e amigável abordagem para desenvolvimento de aplicações de software utilizando de técnicas ágeis e conceitos que ainda permanecem verdadeiros do [Rational Unified Process](Glossary#r). Descontinuado em 2006.|AUP ou PUA|
+|Agile Unified Process (Processo Unificado Ágil))|Uma versão simplificada do RUP. Descreve uma simples e amigável abordagem para desenvolvimento de aplicações de software utilizando de técnicas ágeis e conceitos que ainda permanecem verdadeiros do RUP. Descontinuado em 2006.|AUP ou PUA|
 ***
 | Termo| Descrição |Sigla|
 |:-----------:|:---------------------------------------------------------------------------------------------------:|--------|
