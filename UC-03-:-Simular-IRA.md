@@ -1,4 +1,10 @@
+### Histórico de Versões
 
+| Versão| Data| Descrição| Ator|
+|-------|---------|-----------------------------------------|------------|
+|_0.1_|04/09|Identificação do fluxo básico|Tainara|
+|_0.2_|06/09|Inserção dos demais tópicos|Tainara|
+|_1.0_|12/09|Revisão do documento| Tainara|
 
 ### 1. Introdução
 
