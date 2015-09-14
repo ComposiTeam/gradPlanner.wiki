@@ -1,6 +1,6 @@
 
 
-### Categoria: Planejamento
+## Categoria: Planejamento
 
 Ator: Aluno
 * [UC 01 :  Registrar Histórico] (https://github.com/ComposiTeam/gradPlanner/wiki/UC--01-:-Registrar-Hist%C3%B3rico)
@@ -10,7 +10,7 @@ Ator: Aluno
 * [UC 05 : Inserir Grade Atual](https://github.com/ComposiTeam/gradPlanner/wiki/UC-05-:-Inserir-grade-atual)
 
 
-### Categoria: Feedbacks
+## Categoria: Feedbacks
 
 Ator: Professor
 
@@ -22,15 +22,16 @@ Ator: Aluno
 
 * [UC 04: Compartilhar experiências de disciplina](https://github.com/ComposiTeam/gradPlanner/wiki/Compartilhar-experi%C3%AAncias-de-disciplina)
 
-### Categoria: Comunicação
+## Categoria: Comunicação
 
 
 Ator: Aluno
 * [UC 01 : Enviar Mensagem](https://github.com/ComposiTeam/gradPlanner/wiki/UC-01-:-Enviar-Mensagem)
 
-### Categoria: Básico
+## Categoria: Básico
 
 Ator: Sistema
+
 * [UC 01: Cadastrar usuário](https://github.com/ComposiTeam/gradPlanner/wiki/UC-01:-Registrar-usu%C3%A1rio)
 * [UC 02: Registrar Dados do MW](https://github.com/ComposiTeam/gradPlanner/wiki/UC-02:-Registrar-Dados-do-Matr%C3%ADcula-Web)
 * [UC 03: Retirar Dados do MW](https://github.com/ComposiTeam/gradPlanner/wiki/UC-03:-Retirar-Dados-do-MW)
