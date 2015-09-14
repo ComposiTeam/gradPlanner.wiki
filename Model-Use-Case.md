@@ -76,6 +76,7 @@ Ator: Aluno
 ### Categoria: Básico
 
 Ator: Sistema
+
 |Caso de Uso| Breve Descrição |
 |:---------:|:---------------:|
 |[UC 01: Cadastrar usuário](https://github.com/ComposiTeam/gradPlanner/wiki/UC-01:-Registrar-usu%C3%A1rio)| |
