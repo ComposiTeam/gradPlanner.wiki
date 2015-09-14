@@ -1,1 +1,2 @@
-# Welcome to the gradPlanner wiki!
+![Wiki's Home](http://i.imgur.com/M8mii3o.png)
+![gradPlanner ReadMe](http://i.imgur.com/2ZhhOvW.png)
