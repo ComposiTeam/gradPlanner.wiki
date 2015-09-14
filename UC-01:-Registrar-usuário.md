@@ -24,6 +24,7 @@ Não há pré-condicões para utilizar esse caso de uso.
 4) O Aluno escolhe preencher dados complementares. [ [FA01] ] (https://github.com/ComposiTeam/gradPlanner/wiki/UC-01:-Registrar-usu%C3%A1rio#fa01-cadastrar-dados-complementares)
 
 5) O sistema confirma os dados preenchidos. 
+
   5.1 Fluxo de Exceção: Dados com informações inválidas  [FE5.1];
 
   5.2 Fluxo de de Exceção: E-mail já existente [FE5.2]; 
