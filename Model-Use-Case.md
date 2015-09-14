@@ -79,8 +79,8 @@ Ator: Sistema
 
 |Caso de Uso| Breve Descrição |
 |:---------:|:---------------:|
-|[UC 01: Cadastrar usuário](https://github.com/ComposiTeam/gradPlanner/wiki/UC-01:-Registrar-usu%C3%A1rio)| |
-|[UC 02: Registrar Dados do MW](https://github.com/ComposiTeam/gradPlanner/wiki/UC-02:-Registrar-Dados-do-Matr%C3%ADcula-Web)| |
-|[UC 03: Retirar Dados do MW](https://github.com/ComposiTeam/gradPlanner/wiki/UC-03:-Retirar-Dados-do-MW)| |
-|[UC 04: Obter Conquistas](https://github.com/ComposiTeam/gradPlanner/wiki/%5BUC-04%5D:-Obter-Conquistas)| |
-|[UC 05: Visualizar disciplina](https://github.com/ComposiTeam/gradPlanner/wiki/Visualizar-disciplina)| |
+|[UC 01: Cadastrar usuário](https://github.com/ComposiTeam/gradPlanner/wiki/UC-01:-Registrar-usu%C3%A1rio)|Usuários devem estar devidamente cadastrados e logados para acessar as funcionalidades da aplicação. |
+|[UC 02: Registrar Dados do MW](https://github.com/ComposiTeam/gradPlanner/wiki/UC-02:-Registrar-Dados-do-Matr%C3%ADcula-Web)| O usuário insere as informações de matrícula e senha para o sistema para que seja feita a migração dos dados de forma automática.|
+|[UC 03: Retirar Dados do MW](https://github.com/ComposiTeam/gradPlanner/wiki/UC-03:-Retirar-Dados-do-MW)| O sistema retira as informações das disciplinas do MatriculaWeb.|
+|[UC 04: Obter Conquistas](https://github.com/ComposiTeam/gradPlanner/wiki/%5BUC-04%5D:-Obter-Conquistas)| Os usuários à partir de participações, histórico e dentre outros recebe conquistas na rede social. |
+|[UC 05: Visualizar disciplina](https://github.com/ComposiTeam/gradPlanner/wiki/Visualizar-disciplina)| Os usuários podem visualizar as informações sobre determinada disciplina, que inclui feedbacks e classificações de professores e alunos. |
