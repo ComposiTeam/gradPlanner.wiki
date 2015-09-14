@@ -7,7 +7,7 @@ Ator: Aluno
 * [UC 02 : Recuperar Histórico do MW](https://github.com/ComposiTeam/gradPlanner/wiki/UC-02-:-Recuperar-Hist%C3%B3rico-do-MW)
 * [UC 03 : Simular IRA](https://github.com/ComposiTeam/gradPlanner/wiki/UC-03-:-Simular-IRA)
 * [UC 04 : Sugerir Grade Horária](https://github.com/ComposiTeam/gradPlanner/wiki/UC-04-:-Sugerir-Grade-Hor%C3%A1ria)
-* [UC 05 : Inserir Grade Atual](https://github.com/ComposiTeam/gradPlanner/wiki/UC-05-:-Escolher-Disciplinas-do-Semestre)
+* [UC 05 : Inserir Grade Atual](https://github.com/ComposiTeam/gradPlanner/wiki/UC-05-:-Inserir-grade-atual)
 
 
 ### Categoria: Feedbacks
