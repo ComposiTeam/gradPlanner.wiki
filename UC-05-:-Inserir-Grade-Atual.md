@@ -32,3 +32,9 @@ O caso de uso se inicia quando o estudante seleciona que deseja iniciar o Gerenc
 
 
 ### 4. Protótipo de Interface
+
+### 4.1 Protótipo Fluxo básico
+![](https://github.com/ComposiTeam/Imagens/blob/master/UseCase_Specifications/gerenciar_atividades.png)
+
+### 4.2 Protótipo Fluxo Alternativo
+![](https://github.com/ComposiTeam/Imagens/blob/master/UseCase_Specifications/adicionar_disciplina.png)
