@@ -36,8 +36,6 @@
 
 [Software Architecture Document](Software Architecture Document)
 
-[Class Diagram]
-
 ## Implementation
 
 ## Test
