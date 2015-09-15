@@ -1,0 +1,1 @@
+![](https://github.com/ComposiTeam/Imagens/blob/master/System'sSequenceDiagram/Cen%C3%A1rio%20de%20Inserir%20Grade%20Atual.png)
