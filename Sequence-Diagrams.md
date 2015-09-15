@@ -39,6 +39,6 @@ Ator: Sistema
 
 * [DSS 01 : Cadastrar Usuário](DSS 01 : Cadastrar Usuário) - [UC 01: Cadastrar usuário](https://github.com/ComposiTeam/gradPlanner/wiki/UC-01:-Registrar-usu%C3%A1rio)
 * [DSS 02 : Registrar Dados do MW](DSS 02 : Registrar Dados do MW) - [UC 02: Registrar Dados do MW](https://github.com/ComposiTeam/gradPlanner/wiki/UC-02:-Registrar-Dados-do-Matr%C3%ADcula-Web)
-* [DSS 03 : Retirar Dados do MW](DSS 03 : Retirar Dados do MW)[UC 03: Retirar Dados do MW] - (https://github.com/ComposiTeam/gradPlanner/wiki/UC-03:-Retirar-Dados-do-MW)
+* [DSS 03 : Retirar Dados do MW](DSS 03 : Retirar Dados do MW) - [UC 03: Retirar Dados do MW] - (https://github.com/ComposiTeam/gradPlanner/wiki/UC-03:-Retirar-Dados-do-MW)
 * [DSS 04 : Obter Conquistas](DSS 04 : Obter Conquistas) - [UC 04: Obter Conquistas](https://github.com/ComposiTeam/gradPlanner/wiki/%5BUC-04%5D:-Obter-Conquistas)
 * [DSS 05 : Visualizar Disciplina](DSS 05 : Visualizar Disciplina) - [UC 05: Visualizar disciplina](https://github.com/ComposiTeam/gradPlanner/wiki/Visualizar-disciplina)
