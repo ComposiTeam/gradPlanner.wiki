@@ -1,0 +1,1 @@
+Será descrito em iterações futuras.
