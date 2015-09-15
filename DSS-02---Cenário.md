@@ -1,0 +1,1 @@
+![](https://github.com/ComposiTeam/Imagens/blob/master/System'sSequenceDiagram/Cen%C3%A1rio%20de%20Registrar%20Dados%20do%20Matr%C3%ADcula%20Web.png)
