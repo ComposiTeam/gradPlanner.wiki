@@ -43,3 +43,6 @@
 ## Deployment
 
 ## Configuration and Change Management
+
+## Environment
+[Installing Docker]
