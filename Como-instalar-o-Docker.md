@@ -5,6 +5,7 @@ O guia será divido em sessões para cada sistema operacional que serão acresce
 Ubuntu 14.04
 
 apt-get install docker
+
 apt-get install docker.io
 
 Virtualizando o Mysql
