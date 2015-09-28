@@ -10,6 +10,6 @@ apt-get install docker.io
 
 [Virtualizando o Mysql](https://github.com/ComposiTeam/gradPlanner/wiki/Configurando-Mysql-com-Docker)
 
-Virtualizando o Servidor
+[Virtualizando o Servidor](https://github.com/ComposiTeam/gradPlanner/wiki/Configurando-o-Servidor)
 
 
