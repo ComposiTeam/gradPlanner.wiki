@@ -1,6 +1,6 @@
 ##Introdução
 
-Após seguir o guia de como instalar o Docker, iremos virtualizar o mysql que será utilizado no proejto.
+Após seguir o guia de como instalar o Docker, iremos virtualizar o servidor que será utilizado no proejto.
 
 ##Pré-condições
 
@@ -8,9 +8,9 @@ Docker se baseia no conceito de imagens e container. Imagens são como receitas 
 
 Os containers são os ambientes computacionais que estão rodando na máquina do usuário. 
 
-O projeto irá utilizar o banco de dados Mysql, por isso o primeiro passo é baixar a imagens do Mysql do repositório do DockerHub. Para isso deve ser utilizado o seguinte comando:
+O projeto irá utilizar servidor Jboss, por isso o primeiro passo é baixar a imagens do Jboss do repositório do DockerHub. Para isso deve ser utilizado o seguinte comando:
 
-sudo docker pull mysql
+sudo docker pull jboss/wildfly
 
 ## Configuração
 A automação do ambiente de desenvolvimento é uma premissa para facilitar o desenvolvimento do projeto. Pensando nisso, foi desenvolvido um script para automatizar a virtualização do banco de dados. Esse script precisa apenas de uma configuração. 
