@@ -32,4 +32,4 @@ Esse script irá gerar um container com a versão do Mysql necessária para o pr
 
 1 O script foi testado apenas na distribuição Linux Ubuntu versão 14.04
 
-2. O script cria o bando de dados mas não as tabelas que serão geradas pelo código da aplicação.
+2 O script cria o bando de dados mas não as tabelas que serão geradas pelo código da aplicação.
