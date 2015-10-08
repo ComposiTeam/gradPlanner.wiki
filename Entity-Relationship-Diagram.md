@@ -1,0 +1,1 @@
+![Entity Relationship Diagram](https://github.com/ComposiTeam/Imagens/blob/master/Entity%20Relationship%20Diagram/GRADPLANNER_MER.png)
