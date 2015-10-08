@@ -3,11 +3,14 @@
 ---
 ### **Referências Cruzadas:** [UC 01: Cadastrar Usuário](https://github.com/ComposiTeam/gradPlanner/wiki/UC-01:-Registrar-usu%C3%A1rio)
 
-**Operação:** 
+**Operação:** inserirDadosPessoais(nome, email, senha, curso)
 
-**Pré-Condições:** 
+**Pré-Condições:** O usuário solicitou cadastrar-se.
 
 **Pós-Condições:** 
+
+* Foi criada uma instância de Usuário;
+* usuário foi associado com um curso.
 
 ---
 
