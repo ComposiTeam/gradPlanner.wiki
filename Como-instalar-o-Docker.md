@@ -1,15 +1,29 @@
-Docker é um software de virtualização como o VirtualBox. A vantagem desse sistema é que não é necessário a instalação de um sistema operacional em cima do sistema nativo do computador para a criação de uma ambiente computacional. Devido a essa vantagem a equipe optou por utilizar o software Docker para virtualizar e padronizar o ambiente de desenvolvimento da equipe. Esse guia irá ensinar a instalar o software Docker 
-e outros guias terão a função de ensinar a virtualizar os ambientes necessários. 
-O guia será divido em sessões para cada sistema operacional que serão acrescentadas de acordo com a necessidade do time.
+### 1. O que é o Docker
 
-Ubuntu 14.04
+Docker é um software de virtualização como o VirtualBox. A vantagem desse sistema é que não é necessário a instalação de um sistema operacional em cima do sistema nativo do computador para a criação de uma ambiente computacional. 
 
-apt-get install docker
+### 2. Introdução
 
-apt-get install docker.io
+Devido a essa vantagem a equipe optou por utilizar o software Docker para virtualizar e padronizar o ambiente de desenvolvimento da equipe. Esse guia irá ensinar a instalar o software Docker  e outros guias terão a função de ensinar a virtualizar os ambientes necessários.  O guia será divido em sessões para cada sistema operacional que serão acrescentadas de acordo com a necessidade do time.
 
-[Virtualizando o Mysql](https://github.com/ComposiTeam/gradPlanner/wiki/Configurando-Mysql-com-Docker)
+É necessário que o sistema operacional seja Ubuntu 14.04.
 
-[Virtualizando o Servidor](https://github.com/ComposiTeam/gradPlanner/wiki/Configurando-o-Servidor)
+### 3. Comandos de instalação
 
+Utilizando o terminal, faça:
+
+```javascript
+$ apt-get install docker
+
+$ apt-get install docker.io
+
+```
+
+### 4. Guias de virtualização
+
+Abaixo constam os tutoriais para a virtualização do MySql e do Servidor, respectivamente.
+
+1 - [Configurando Mysql com Docker](https://github.com/ComposiTeam/gradPlanner/wiki/Configurando-Mysql-com-Docker)
+
+2 - [Configurando o Servidor](https://github.com/ComposiTeam/gradPlanner/wiki/Configurando-o-Servidor)
 
