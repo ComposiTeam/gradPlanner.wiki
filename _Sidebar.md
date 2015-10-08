@@ -45,4 +45,4 @@
 ## Configuration and Change Management
 
 ## Environment
-[Installing Docker](https://github.com/ComposiTeam/gradPlanner/wiki/Como-instalar-o-Docker)
+[Enviroment Configuration Guid](https://github.com/ComposiTeam/gradPlanner/wiki/Como-instalar-o-Docker)
