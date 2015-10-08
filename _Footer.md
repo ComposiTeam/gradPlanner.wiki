@@ -1,0 +1,1 @@
+![gradPlanner Footer](http://i.imgur.com/8rEYvuM.png)
