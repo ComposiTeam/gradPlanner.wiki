@@ -30,6 +30,8 @@
 
 [Model Use Case](Model Use Case)
 
+[Entity Relationship Diagram](https://github.com/ComposiTeam/gradPlanner/wiki/Entity-Relationship-Diagram)
+
 [Operation Contracts](Operation Contracts)
 
 [Sequence Diagrams](Sequence Diagrams)
