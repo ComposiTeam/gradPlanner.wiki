@@ -19,6 +19,8 @@ Criador - Especialista na Informação - Alta Coesão - Baixo Acoplamento - Cont
 |**Problema**|Quem deve ser responsável por criar uma instância de?|
 |**Solução**||
 
+![](https://github.com/ComposiTeam/Imagens/blob/master/GRASP/Creator.png)
+
 O todo é responsável pela criação das partes.
 
 --- 
@@ -30,7 +32,7 @@ O todo é responsável pela criação das partes.
 |**Problema**|Quem deve ter a responsabilidade sob um dado comportamento?|
 |**Solução**|Atribuir a responsabilidade ao especialista da informação.|
 
-
+![](https://github.com/ComposiTeam/Imagens/blob/master/GRASP/ExpertInvencaoPura.png)
 get TAL informação
 CalculadoraDeIRA contém informações necessárias e suficientes sobre Histórico e Menção. Portanto CalculadoraDeIRA tem a informação necessária para satisfazer a responsabilidade de Calcular o IRA.
 
@@ -47,6 +49,7 @@ Especialistas Parciais (Compartilham informações por troca de mensagens. )
 1- O sistema global;
 2- Um cenário do caso de uso.||
 
+![](https://github.com/ComposiTeam/Imagens/blob/master/GRASP/DColabora%C3%A7%C3%A3oRegistrarHist%C3%B3rico.png)
 
 Controlador de Caso de Uso: controla a execução de cada caso de uso.
 
@@ -71,6 +74,7 @@ Polimorfismo aplicado no projeto: métodos adicionarResultado, gerarHistorico, v
 |**Problema**|Uma responsabilidade deve ser alocada a um objeto mas vai atrapalhar a Coesão ou o Acoplamento daquele objeto.||
 |**Solução**|Atribuir um conjunto de responsabilidades altamente coeso a uma classe artificial ou de conveniência e que não represente um conceito do domínio do problema.||
 
+![](https://github.com/ComposiTeam/Imagens/blob/master/GRASP/ExpertInvencaoPura.png)
 
 No “mundo real” não existe uma calculadora de IRA.
 
@@ -86,7 +90,7 @@ No “mundo real” não existe um Gerador de Grade.
 |**Problema**|Como desacoplar os objetos (enfraquecer o acoplamento) e aumentar as chances de reutilização?||
 |**Solução**|Utilizar um objeto intermediário entre dois (ou mais) objetos.||
 
-
+![](https://github.com/ComposiTeam/Imagens/blob/master/GRASP/DColabora%C3%A7%C3%A3oRegistrarHist%C3%B3rico.png)
 
 O objeto transcriptOfRecordsService é intermediário entre o Bean e a DAO. Oferece uma proteção para o objeto cliente de futuras variações no objeto que está sendo utilizado. 
 
