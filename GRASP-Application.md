@@ -62,6 +62,7 @@ Controlador de Caso de Uso: controla a execução de cada caso de uso.
 |**Problema**|Como tratar alternativas com base no tipo do objeto?||
 |**Solução**|Atribuir a responsabilidade aos tipos de objeto (ou da classe) cujo comportamento varia por meio de operações polimórficas.||
 
+![](https://github.com/ComposiTeam/Imagens/blob/master/GRASP/Polimorfism.png)
 
 Polimorfismo aplicado no projeto: métodos adicionarResultado, gerarHistorico, visualizarHistorico são sobrescritos. 
 
