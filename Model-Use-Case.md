@@ -25,11 +25,15 @@ Os principais atores do GradPlanner estão representados na tabela a seguir:
 
 # 3 Modelo de Casos de Uso
 
-Encontra-se na figura abaixo a modelagem dos casos de uso e a interação dos atores com eles de todo o sistema.
+Encontra-se na figura abaixo duas versões dos casos de uso e a interação dos atores com eles de todo o sistema.
 
+## Modelo de Caso de Uso Versão 1.0
 ![Use Case Model All Actors and Use Cases](https://github.com/ComposiTeam/Imagens/blob/master/UseCaseModel/big_use_case_model.png)
 
-#4 Descrição dos Use Cases
+## Modelo de Caso de Uso Versão 2.0
+![](https://github.com/ComposiTeam/Imagens/blob/master/UseCaseModel/UseCase%20Diagram2.png)
+
+#4 Breve descrição dos casos de uso
 
 
 
@@ -43,19 +47,9 @@ Ator: Aluno
 |[UC 02 : Recuperar Histórico do MW](https://github.com/ComposiTeam/gradPlanner/wiki/UC-02-:-Recuperar-Hist%C3%B3rico-do-MW)| O histórico do MatriculaWeb é recuperado de forma automática. |
 |[UC 03 : Simular IRA](https://github.com/ComposiTeam/gradPlanner/wiki/UC-03-:-Simular-IRA)| O cálculo do IRA é feito baseado no histórico.|
 |[UC 04 : Sugerir Grade Horária](https://github.com/ComposiTeam/gradPlanner/wiki/UC-04-:-Sugerir-Grade-Hor%C3%A1ria)| O sistema sugere uma grade horária para o usuário. |
-|[UC 05 : Inserir Grade Atual](https://github.com/ComposiTeam/gradPlanner/wiki/UC-05-:-Inserir-grade-atual)| O usuário informa quais disciplinas estão sendo cursadas nesse semestre. |
 
 
 ### Categoria: Feedbacks
-
-Ator: Professor
-
-
-|Caso de Uso| Breve Descrição |
-|:---------:|:---------------:|
-|[UC 01: Incluir feedback de professor](https://github.com/ComposiTeam/gradPlanner/wiki/Incluir-feedback-de-Professor) | Professor escreve um feedback sobre determinada disciplina.|
-| [UC 02: Alterar feedback de professor](https://github.com/ComposiTeam/gradPlanner/wiki/Alterar-Feedback-de-Professor)| Professor altera um feedback escrito por ele sobre uma disciplina.|
-|[UC 03: Excluir feedback de professor](https://github.com/ComposiTeam/gradPlanner/wiki/Excluir-Feedback-de-Professor)| Professor exlui feedback escrito por ele sobre uma disciplina.|
 
 Ator: Aluno
 
@@ -64,14 +58,6 @@ Ator: Aluno
 |:---------:|:---------------:|
 |[UC 04: Compartilhar experiências de disciplina](https://github.com/ComposiTeam/gradPlanner/wiki/Compartilhar-experi%C3%AAncias-de-disciplina)| Alunos veteranos compartilham opiniões sobre determinada disciplina.|
 
-### Categoria: Comunicação
-
-
-Ator: Aluno
-
-|Caso de Uso| Breve Descrição |
-|:---------:|:---------------:|
-|[UC 01 : Enviar Mensagem](https://github.com/ComposiTeam/gradPlanner/wiki/UC-01-:-Enviar-Mensagem)| Uma mensagem é enviada para diversas plataformas de comunicação cadastradas de um mesmo estudante, facilitando a comunicação nos trabalhos em grupo.|
 
 ### Categoria: Básico
 
@@ -82,5 +68,4 @@ Ator: Sistema
 |[UC 01: Cadastrar usuário](https://github.com/ComposiTeam/gradPlanner/wiki/UC-01:-Registrar-usu%C3%A1rio)|Usuários devem estar devidamente cadastrados e logados para acessar as funcionalidades da aplicação. |
 |[UC 02: Registrar Dados do MW](https://github.com/ComposiTeam/gradPlanner/wiki/UC-02:-Registrar-Dados-do-Matr%C3%ADcula-Web)| O usuário insere as informações de matrícula e senha para o sistema para que seja feita a migração dos dados de forma automática.|
 |[UC 03: Retirar Dados do MW](https://github.com/ComposiTeam/gradPlanner/wiki/UC-03:-Retirar-Dados-do-MW)| O sistema retira as informações das disciplinas do MatriculaWeb.|
-|[UC 04: Obter Conquistas](https://github.com/ComposiTeam/gradPlanner/wiki/%5BUC-04%5D:-Obter-Conquistas)| Os usuários à partir de participações, histórico e dentre outros recebe conquistas na rede social. |
 |[UC 05: Visualizar disciplina](https://github.com/ComposiTeam/gradPlanner/wiki/Visualizar-disciplina)| Os usuários podem visualizar as informações sobre determinada disciplina, que inclui feedbacks e classificações de professores e alunos. |
