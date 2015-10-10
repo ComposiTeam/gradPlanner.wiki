@@ -19,7 +19,7 @@ O Documento de Arquitetura fornece uma visão arquitetural abrangente do sistema
 
 Este Documento de Arquitetura de Software se aplica ao Projeto GradPlanner e aos webServices relacionados à ele, desenvolvido na disciplinaa de Desenho de Software da Universidade de Brasília pelo curso de Engenharia de Software.
 
-#$ Definições, Acrônimos e Abreviações
+# Definições, Acrônimos e Abreviações
 
 As definições, acrônimos e abreviações encontram-se vide documento [Glossário.](https://github.com/ComposiTeam/gradPlanner/wiki/Glossary).
 
