@@ -216,6 +216,10 @@ UNIVERSIDADE DE BRASÍLIA. Guia do Calouro. Disponível em: <http://www.unb.br/a
 
 ####G
 
+| Termo| Descrição |Sigla|
+|:-----------:|:---------------------------------------------------------------------------------------------------:|--------|
+|General Responsibility Assignment Software Patterns| O padrão GRASP (abreviatura do inglês “General Responsibility Assignment Software Patterns”) é utilizado neste projeto como ferramenta para dominar conceitos importantes Projeto Orientado a Objetos e aplicar de modo a atribuir responsabilidades com objetivos específicos.|GRASP|
+
 ***
 
 ####H
@@ -255,6 +259,9 @@ UNIVERSIDADE DE BRASÍLIA. Guia do Calouro. Disponível em: <http://www.unb.br/a
 
 ####P
 
+| Termo| Descrição |Termo em inglês|
+|:-----------:|:---------------------------------------------------------------------------------------------------:|--------|
+|Padrão de Projeto| é uma solução geral reutilizável para um problema que ocorre com frequência dentro de um determinado contexto no projeto de software. Exemplos: GRASP e GOF| Design Patterns|
 ***
 
 ####Q
