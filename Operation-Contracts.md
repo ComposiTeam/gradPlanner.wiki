@@ -9,8 +9,8 @@
 
 **Pós-Condições:** 
 
-* Foi criada uma instância de Usuário;
-* usuário foi associado com um curso.
+* Foi criada uma instância usuário de Usuário;
+* usuário foi associado a um aluno
 
 ---
 
@@ -31,86 +31,5 @@
 
 **Pós-Condições:** 
 * Todos os dados a serem simulados foram registrados; 
-
----
-
-### **Referências Cruzadas:** 
-
-**Operação:** 
-
-**Pré-Condições:** 
-
-**Pós-Condições:** 
-
----
-
-### **Referências Cruzadas:** 
-
-**Operação:** 
-
-**Pré-Condições:** 
-
-**Pós-Condições:** 
-
----
-
-### **Referências Cruzadas:** 
-
-**Operação:** 
-
-**Pré-Condições:** 
-
-**Pós-Condições:** 
-
----
-
-### **Referências Cruzadas:** 
-
-**Operação:** 
-
-**Pré-Condições:** 
-
-**Pós-Condições:** 
-
----
-
-
-### **Referências Cruzadas:** 
-
-**Operação:** 
-
-**Pré-Condições:** 
-
-**Pós-Condições:** 
-
----
-
-### **Referências Cruzadas:** 
-
-**Operação:** 
-
-**Pré-Condições:** 
-
-**Pós-Condições:** 
-
----
-
-### **Referências Cruzadas:** 
-
-**Operação:** 
-
-**Pré-Condições:** 
-
-**Pós-Condições:** 
-
----
-
-### **Referências Cruzadas:** 
-
-**Operação:** 
-
-**Pré-Condições:** 
-
-**Pós-Condições:** 
 
 ---
