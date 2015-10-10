@@ -31,12 +31,12 @@ Durante a fase de Elaboração desse projeto, foi planejado elaborar esse docume
 
 O Sistema é composto pelas camadas:
 
-GUI (View)- Interface Gráfica com o Usuário
-Domínio
-Controladores
-Serviços
-DAO
-WebService
+* GUI (View)- Interface Gráfica com o Usuário
+* Domínio
+* Controladores
+* Serviços
+* DAO
+* WebService
 
 
 Cada camada possui sua responsabilidade, sendo todas separadas de acordo com sua área de interesse. As camadas superiores procuram ser mais específicas em detrimento das demais, e a relação entre as camadas ocorre de forma que a colaboração e o acoplamento entre camadas superiores e inferiores é evitado.
