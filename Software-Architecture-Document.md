@@ -9,7 +9,7 @@
 
 # 1 Introdução
 
-O Documento de Arquitetura desvreve as principais visões e camadas que abrangem o sistema.
+O Documento de Arquitetura descreve as principais visões e camadas que abrangem o sistema.
 
 ## Finalidade
 
