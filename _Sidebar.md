@@ -40,6 +40,10 @@
 
 ## Implementation
 
+[GRASP Application](https://github.com/ComposiTeam/gradPlanner/wiki/GRASP-Application)
+
+[GOF Application](GOF Application)
+
 ## Test
 
 ## Deployment
